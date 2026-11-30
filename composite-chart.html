@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The composite chart: how to read a relationship chart · 3suns</title>
+<meta name="description" content="What a composite chart is, how it is made from the midpoints of two birth charts, and how to read the composite Sun, Moon, Ascendant and houses. With examples from 3suns.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0d1124">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The composite chart">
+<meta property="og:description" content="One chart for the relationship, made from the midpoints of two birth charts.">
+<meta property="og:url" content="https://3suns.app/composite-chart">
+<meta property="og:site_name" content="3suns">
+<meta property="og:image" content="https://3suns.app/img/og-daylight.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="3suns, astrology software for Mac and Windows, with a natal chart wheel">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://3suns.app/img/og-daylight.jpg">
+<link rel="canonical" href="https://3suns.app/composite-chart">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/cormorant-garamond-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://3suns.app/composite-chart#page","url":"https://3suns.app/composite-chart","name":"The composite chart","description":"What a composite chart is, how it is made from the midpoints of two birth charts, and how to read the composite Sun, Moon, Ascendant and houses. With examples from 3suns.","isPartOf":{"@id":"https://3suns.app/#website"},"about":{"@type":"Thing","name":"Composite chart"},"mentions":{"@id":"https://3suns.app/#app"},"publisher":{"@id":"https://3suns.app/#publisher"},"inLanguage":"en","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"3suns","item":"https://3suns.app/"},{"@type":"ListItem","position":2,"name":"Learn","item":"https://3suns.app/learn"},{"@type":"ListItem","position":3,"name":"Composite chart","item":"https://3suns.app/composite-chart"}]}},{"@type":"FAQPage","@id":"https://3suns.app/composite-chart#faq","mainEntity":[{"@type":"Question","name":"Is the composite chart the same as the Davison chart?","acceptedAnswer":{"@type":"Answer","text":"No. The composite is made of midpoints between the two charts, and is not a real moment. The Davison chart is the real sky at the midpoint in time and place between the two births. See the table above."}},{"@type":"Question","name":"Why is composite Mercury opposite the Sun?","acceptedAnswer":{"@type":"Answer","text":"Because each composite planet is a midpoint on the shorter arc. If the two Suns are close together but the two Mercurys fall on opposite sides of the circle, their midpoint can land far from the composite Sun. It cannot happen in a real chart, so most astrologers give it little weight."}},{"@type":"Question","name":"Can I use transits with a composite chart?","acceptedAnswer":{"@type":"Answer","text":"Many astrologers do, reading transits to composite planets as times when the relationship is tested or renewed. The composite cannot be progressed in the usual way, which is one reason people also use the Davison chart."}},{"@type":"Question","name":"Does a composite need both birth times?","acceptedAnswer":{"@type":"Answer","text":"For the planets, no. For the Ascendant, Midheaven and houses, yes, because they come from the two Midheavens."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav nav--night" id="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="/" aria-label="3suns home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="bm1" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#ffe2a8"/><stop offset=".6" stop-color="#e2b467"/><stop offset="1" stop-color="#b9823a"/></radialGradient><radialGradient id="bm2" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#ffc0a3"/><stop offset=".6" stop-color="#ef8a6b"/><stop offset="1" stop-color="#c25f45"/></radialGradient><radialGradient id="bm3" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#e6dcff"/><stop offset=".6" stop-color="#b39cff"/><stop offset="1" stop-color="#7e66d6"/></radialGradient></defs><circle cx="22" cy="37" r="14" fill="url(#bm1)"/><circle cx="43" cy="23" r="9.5" fill="url(#bm2)"/><circle cx="44" cy="47" r="7" fill="url(#bm3)"/></svg>
+      <span class="brand-name">3suns</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="/#workspace">Workspace</a>
+      <a href="/#charts">Charts</a>
+      <a href="/#features">Features</a>
+      <a href="/#accuracy">Accuracy</a>
+      <a href="/#reports">Reports</a>
+      <a href="/learn">Learn</a>
+      <a href="/download#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-night" href="/download">Download</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="band band--top dl-top" id="top">
+  <div class="wrap">
+    <div class="closing-row">
+      <div class="closing-copy">
+        <p class="eyebrow"><span class="dot sun-lilac" aria-hidden="true"></span><a class="crumb" href="/learn">Learn</a> · Relationships</p>
+        <h1>The composite chart, <em>one chart for two.</em></h1>
+        <p>A composite chart treats a relationship as something with a life of its own. It is made by taking the midpoint between each pair of planets in two birth charts, and it describes what the two people create together.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec legal guide learn" id="guide">
+  <div class="wrap legal-wrap">
+
+    <div class="legal-short">
+      <h2>In short</h2>
+      <ul>
+        <li>Each composite planet sits at the <b>midpoint</b> between the two people's positions of that planet.</li>
+        <li>The houses come from the <b>composite Midheaven</b>, so the chart needs both birth times.</li>
+        <li>Read it like a birth chart, but for the <b>relationship</b>: its purpose (Sun), its emotional life (Moon), how it looks to others (Ascendant).</li>
+        <li>In 3suns: the composite chart for any two charts, with its aspects, and a composite section in the Relationship report.</li>
+      </ul>
+    </div>
+
+    <h2 id="what">What a composite chart is</h2>
+    <p>Take the Sun in one chart and the Sun in the other, and find the point halfway between them on the shorter side of the circle. That is the composite Sun. Do the same for the Moon, the planets and the Midheaven, and you have a composite chart. The method was taken up widely after Robert Hand's book <i>Planets in Composite</i> in 1975.</p>
+    <p>The Ascendant and houses cannot be found the same way, because the midpoint of two Ascendants does not always fit the midpoint of two Midheavens. The usual answer, and the one 3suns uses, is to start from the composite Midheaven and work out the Ascendant and the house cusps for the average latitude of the two birthplaces.</p>
+    <p>Because every planet is a midpoint, a composite chart can do things no real sky can. Mercury or Venus can end up far from the Sun, even opposite it, when the two people's Suns are on one side of the circle and their Mercurys on the other. Read such placements with a light hand.</p>
+
+    <h2 id="why">Why astrologers use it</h2>
+    <p>Synastry shows two people reacting to each other. The composite shows the third thing in the room: the relationship. People often recognise it at once, because it describes how the couple behaves together, which can be quite unlike how either behaves alone. Two quiet people can have a composite Sun in Leo in the 5th house, and a social life that surprises both of them.</p>
+
+    <h2 id="read">How to read a composite chart</h2>
+    <ol class="guide-steps">
+      <li><b>The composite Sun</b> by sign and house: what the relationship is for and where it puts its energy.</li>
+      <li><b>The composite Moon</b>: the emotional climate, what makes the relationship feel safe, and the daily habits it settles into.</li>
+      <li><b>The Ascendant and planets near the angles</b>: how the couple meets the world and what others see first. A planet on the composite Ascendant or Midheaven colours the whole relationship.</li>
+      <li><b>Venus, Mars and Saturn</b>: affection and pleasure, desire and conflict, and structure and commitment, by sign, house and aspect.</li>
+      <li><b>The busiest houses</b>: several composite planets in the 4th point to home and family, in the 10th to shared work or public life, in the 8th to shared resources and intensity.</li>
+      <li><b>Aspects inside the composite</b>: a composite Sun square Saturn is a relationship that works hard and is tested; a Moon trine Jupiter one that is warm and generous.</li>
+    </ol>
+
+    <figure class="guide-fig">
+      <div class="win"><img src="/img/learn/composite.webp" width="1920" height="1200" alt="A composite chart in 3suns made from two fictional birth charts, with the aspects inside the composite listed on the right" loading="lazy"></div>
+      <figcaption>A composite chart for two fictional people: each planet the midpoint of the pair, with the composite aspects on the right.</figcaption>
+    </figure>
+
+    <h2 id="compare">Composite or Davison?</h2>
+
+    <div class="guide-table guide-table--plain" role="region" aria-label="Composite chart and Davison chart compared" tabindex="0">
+      <table>
+        <thead><tr><th scope="col"></th><th scope="col">Composite chart</th><th scope="col">Davison chart</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Made from</th><td>The midpoint of each pair of planets</td><td>The real sky at the midpoint in time and place</td></tr>
+          <tr><th scope="row">Is it a real moment?</th><td>No, it is a set of midpoints</td><td>Yes, an actual date, time and place</td></tr>
+          <tr><th scope="row">Mercury and Venus</th><td>Can land far from the Sun</td><td>Always near the Sun, as in any real chart</td></tr>
+          <tr><th scope="row">Houses</th><td>From the composite Midheaven at the average latitude</td><td>Ordinary houses for the midpoint time and place</td></tr>
+          <tr><th scope="row">Progressions and returns</th><td>Not in the usual way</td><td>Yes, like any birth chart</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Many astrologers look at both. They often agree in broad strokes, and where they differ, both can be informative.</p>
+
+    <h2 id="in-3suns">The composite in 3suns</h2>
+    <ul>
+      <li>A <b>composite chart</b> for any two saved charts: midpoints on the shorter arc, houses from the composite Midheaven in your chosen house system.</li>
+      <li>The <b>aspects inside the composite</b>, with a full aspect grid and every point you show on the wheel.</li>
+      <li>If one birth time is unknown, the composite has <b>no houses or angles</b>, and 3suns says so on the chart.</li>
+      <li>A <b>composite section</b> with the wheel in the Relationship report, after the synastry and the house overlays.</li>
+    </ul>
+
+    <h2 id="questions">Questions</h2>
+    <div class="faq-list guide-faq">
+      <details open><summary>Is the composite chart the same as the Davison chart?</summary><p>No. The composite is made of midpoints between the two charts, and is not a real moment. The Davison chart is the real sky at the midpoint in time and place between the two births. See the table above.</p></details>
+      <details><summary>Why is composite Mercury opposite the Sun?</summary><p>Because each composite planet is a midpoint on the shorter arc. If the two Suns are close together but the two Mercurys fall on opposite sides of the circle, their midpoint can land far from the composite Sun. It cannot happen in a real chart, so most astrologers give it little weight.</p></details>
+      <details><summary>Can I use transits with a composite chart?</summary><p>Many astrologers do, reading transits to composite planets as times when the relationship is tested or renewed. The composite cannot be progressed in the usual way, which is one reason people also use the Davison chart.</p></details>
+      <details><summary>Does a composite need both birth times?</summary><p>For the planets, no. For the Ascendant, Midheaven and houses, yes, because they come from the two Midheavens.</p></details>
+    </div>
+
+    <h2 id="more">Keep learning</h2>
+    <ul class="learn-cards learn-cards--related">
+      <li><a href="/synastry"><b>Synastry</b><span>Two birth charts side by side: the aspects between them and where each lands in the other's houses.</span></a></li>
+      <li><a href="/davison-chart"><b>Davison chart</b><span>A real chart for the moment and place halfway between two births.</span></a></li>
+      <li><a href="/midpoints"><b>Midpoints</b><span>The halfway points between planets, read on the 90° dial: cosmobiology and Uranian astrology.</span></a></li>
+      <li><a href="/birth-chart"><b>How to read a birth chart</b><span>Where to start with a natal chart: planets, signs, houses and aspects, in a sensible order.</span></a></li>
+      <li><a href="/astrology-reports"><b>Astrology reports</b><span>Natal, year-ahead and relationship reports: what a good one contains and how to use it.</span></a></li>
+    </ul>
+    <p class="learn-all"><a href="/learn">All techniques</a></p>
+
+  </div>
+</section>
+</main>
+
+<!-- DOWNLOAD and footer: the page ends at night -->
+<div class="band band--end">
+  <div class="wrap">
+    <section class="closing-row" id="download">
+      <div class="closing-copy">
+        <p class="eyebrow"><span class="dot sun-coral" aria-hidden="true"></span>Download</p>
+        <h2>Try it <em>in 3suns</em></h2>
+        <p>For Mac and Windows. No account needed, and your charts stay on your computer.</p>
+        <div class="dl-pair">
+          <a class="btn btn-lg btn-gold dl-mac" data-dl="macArm" href="/download"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span>Download for Mac <small>(Apple Silicon)</small></span></a>
+          <a class="btn btn-lg btn-ghost dl-win" data-dl="windows" href="/download"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span>Windows</span></a>
+        </div>
+        <p class="more"><a href="/download">Intel Macs, system requirements, questions and the full feature list</a></p>
+      </div>
+      <div class="suns3" aria-hidden="true"><span class="sun sun-gold"></span><span class="sun sun-coral drift"></span><span class="sun sun-lilac drift slow"></span></div>
+    </section>
+    <footer class="foot">
+      <div class="foot-brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="37" r="14" fill="url(#bm1)"/><circle cx="43" cy="23" r="9.5" fill="url(#bm2)"/><circle cx="44" cy="47" r="7" fill="url(#bm3)"/></svg>
+        <span>3suns is published by Karia LLC.</span>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/download">Download</a></li>
+        <li><a href="/learn">Learn astrology</a></li>
+        <li><a href="/solar-fire">Solar Fire charts</a></li>
+        <li><a href="/primary-directions">Primary directions</a></li>
+        <li><a href="/mac">3suns for Mac</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+        <li class="needs-contact" hidden><a data-contact href="#"></a></li>
+      </ul>
+      <p class="foot-fine">Planet positions in the app: Swiss Ephemeris. The live wheel on the home page: Astronomy Engine (MIT licence), computed in your browser. Charts shown on this site belong to fictional people.</p>
+    </footer>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/config.js?r=2"></script>
+<script src="/js/analytics.js"></script>
+<script src="/js/site.js"></script>
+</body>
+</html>
