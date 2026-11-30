@@ -11,6 +11,27 @@
 - [3suns for Mac](https://3suns.app/mac): native builds for Apple Silicon and Intel, macOS 11 or later, notarized by Apple, which version to choose, offline use and updates
 - [Privacy policy](https://3suns.app/privacy): charts stay on the user's computer; the app only goes online for its licence key and updates; the website counts visits without cookies
 
+## Learn
+
+Plain guides to astrology techniques: what each one is, why astrologers use it and how to read it, then how it works in 3suns.
+
+- [Learn astrology techniques](https://3suns.app/learn): the index of every guide
+- [Transits](https://3suns.app/transits): The planets today against your birth chart: the most used way to see what a time will bring.
+- [Secondary progressions](https://3suns.app/secondary-progressions): A day after birth for each year of life: the slow, inner unfolding of the chart.
+- [Solar arc directions](https://3suns.app/solar-arc-directions): Every point of the chart moved by the Sun's progressed arc, about a degree a year.
+- [Solar return](https://3suns.app/solar-return): The chart for the moment the Sun comes back to its birth degree: a map of the year ahead.
+- [Lunar return](https://3suns.app/lunar-return): The Moon back at its birth degree every 27 days: a small chart for each month.
+- [Saturn return](https://3suns.app/saturn-return): Saturn back at its birth place around 29, 59 and 88, and the returns of the other planets.
+- [Eclipses](https://3suns.app/eclipses): New and Full Moons near the nodes, and what they mean when they fall on your chart.
+- [Retrograde planets](https://3suns.app/retrograde-planets): Why planets seem to move backwards, how often it happens, and how to read stations.
+- [Void of course Moon](https://3suns.app/void-of-course-moon): When the Moon makes no more aspects before leaving its sign, and why it matters for timing.
+- [Graphic ephemeris](https://3suns.app/graphic-ephemeris): A year of planetary motion as lines on a graph: transits at a glance.
+- [Electional astrology](https://3suns.app/electional-astrology): Choosing a good moment to begin: a wedding, a launch, a move or a signing.
+- [Annual profections](https://3suns.app/profections): One sign a year from the Ascendant: the house and the lord of each year of life.
+- [Firdaria](https://3suns.app/firdaria): The Persian planetary periods: 75 years of life ruled in turn by each planet.
+- [Zodiacal releasing](https://3suns.app/zodiacal-releasing): Vettius Valens's technique from the Lots of Spirit and Fortune: chapters, peaks and turning points.
+- [Planetary hours](https://3suns.app/planetary-hours): The day and night split into twelve unequal hours, each ruled by a planet in Chaldean order.
+
 ## Key facts
 
 - Systems: macOS 11 Big Sur or later (Apple Silicon or Intel; signed by Karia LLC and notarized by Apple) and 64-bit Windows 10 or 11, including Windows tablets. No iPad or Android app yet.

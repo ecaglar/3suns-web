@@ -577,3 +577,18 @@ html.dlh-open { overflow: hidden; }
 .guide-fine { margin-top: 40px; font-size: 0.875rem; }
 .bring-item p.bring-more, .panel-more { font-size: 0.9375rem; font-weight: 600; }
 .panel-more { margin-top: 14px; }
+
+/* learning pages (/learn and one page per technique): cards, crumb, plain tables */
+.band .eyebrow .crumb { color: inherit; text-decoration: none; }
+.band .eyebrow .crumb:hover { text-decoration: underline; text-underline-offset: 3px; }
+.legal ul.learn-cards { list-style: none; margin: 16px 0 8px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; }
+.learn-cards li { display: flex; }
+.learn-cards a { flex: 1; display: grid; align-content: start; gap: 6px; padding: 16px 18px; border: 1px solid var(--paper-line); border-radius: var(--radius); background: var(--paper-hi); text-decoration: none; color: var(--paper-ink-2); transition: border-color .15s ease, transform .15s ease; }
+.learn-cards a:hover, .learn-cards a:focus-visible { border-color: var(--paper-accent); transform: translateY(-1px); }
+.learn-cards b { color: var(--paper-ink); font-size: 1.0625rem; font-weight: 600; }
+.learn-cards span { font-size: 0.9375rem; line-height: 1.5; }
+.learn h2 .dot { display: inline-block; margin-right: 14px; vertical-align: 0.2em; }
+.learn h2 + p { margin-top: 4px; }
+.learn-all { margin-top: 14px; font-size: 0.9375rem; font-weight: 600; }
+.guide-table--plain td:nth-child(2) { white-space: normal; font-style: normal; }
+@media (prefers-reduced-motion: reduce) { .learn-cards a { transition: none; } .learn-cards a:hover { transform: none; } }
