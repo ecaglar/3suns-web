@@ -11,6 +11,59 @@
 - [3suns for Mac](https://3suns.app/mac): native builds for Apple Silicon and Intel, macOS 11 or later, notarized by Apple, which version to choose, offline use and updates
 - [Privacy policy](https://3suns.app/privacy): charts stay on the user's computer; the app only goes online for its licence key and updates; the website counts visits without cookies
 
+## Learn
+
+Plain guides to astrology techniques: what each one is, why astrologers use it and how to read it, then how it works in 3suns.
+
+- [Learn astrology techniques](https://3suns.app/learn): the index of every guide
+- [How to read a birth chart](https://3suns.app/birth-chart): Where to start with a natal chart: planets, signs, houses and aspects, in a sensible order.
+- [Aspects](https://3suns.app/astrology-aspects): The angles between planets: which ones count, what each means, and how to read the aspect grid.
+- [Orbs](https://3suns.app/aspect-orbs): How far from exact an aspect may be: orbs by aspect, and William Lilly's orbs by planet.
+- [Aspect patterns](https://3suns.app/aspect-patterns): Grand trines, T-squares, grand crosses, yods, kites and stelliums, and how to read them.
+- [Declination and parallels](https://3suns.app/declination-parallels): Aspects measured north and south of the equator: parallels, contraparallels and out-of-bounds planets.
+- [House systems](https://3suns.app/house-systems): Placidus, Whole Sign, Koch, Equal and the rest: how they divide the sky and why they differ.
+- [Lunar nodes](https://3suns.app/lunar-nodes): The North and South Nodes: where the Moon's path crosses the Sun's, and what they mean in a chart.
+- [Asteroids and other points](https://3suns.app/asteroids): Chiron, Ceres, Pallas, Juno, Vesta, Lilith and the rest: what they add to a chart.
+- [Vertex and East Point](https://3suns.app/vertex): The Vertex, Anti-Vertex and East Point: three sensitive points made from the horizon and the meridian.
+- [Midpoints](https://3suns.app/midpoints): The halfway points between planets, read on the 90° dial: cosmobiology and Uranian astrology.
+- [Harmonic charts](https://3suns.app/harmonic-charts): The chart multiplied by a number: the 5th, 7th and 9th harmonics and what they reveal.
+- [Biwheels and multiwheels](https://3suns.app/biwheels): Two, three or four charts in rings around each other: how to read a biwheel and a multiwheel.
+- [Heliocentric charts](https://3suns.app/heliocentric-chart): The planets as seen from the Sun: no retrogrades, and the Earth in the Sun's place.
+- [Rectification](https://3suns.app/chart-rectification): Finding an uncertain birth time from the events of a life, by checking the angles against the dates.
+- [Astrology reports](https://3suns.app/astrology-reports): Natal, year-ahead and relationship reports: what a good one contains and how to use it.
+- [Essential dignities](https://3suns.app/essential-dignities): Domicile, exaltation, triplicity, term and face: how strong a planet is by its place in the zodiac.
+- [Accidental dignities](https://3suns.app/accidental-dignities): House, motion, the Sun's light and aspects: how much power a planet has to act in a chart.
+- [Reception and dispositors](https://3suns.app/mutual-reception): When two planets stand in each other's signs, and who rules whom: reception and dispositor chains.
+- [Almuten](https://3suns.app/almuten): The planet with the most dignity over a degree, or over the whole chart.
+- [Arabic parts](https://3suns.app/arabic-parts): The Part of Fortune and the other lots: points made from three positions, reversed by night.
+- [Antiscia](https://3suns.app/antiscia): Mirror points across the solstice axis: hidden connections between planets.
+- [Fixed stars](https://3suns.app/fixed-stars): Regulus, Spica, Algol and the rest: star conjunctions and parans, and how to read them.
+- [Transits](https://3suns.app/transits): The planets today against your birth chart: the most used way to see what a time will bring.
+- [Secondary progressions](https://3suns.app/secondary-progressions): A day after birth for each year of life: the slow, inner unfolding of the chart.
+- [Solar arc directions](https://3suns.app/solar-arc-directions): Every point of the chart moved by the Sun's progressed arc, about a degree a year.
+- [Solar return](https://3suns.app/solar-return): The chart for the moment the Sun comes back to its birth degree: a map of the year ahead.
+- [Lunar return](https://3suns.app/lunar-return): The Moon back at its birth degree every 27 days: a small chart for each month.
+- [Saturn return](https://3suns.app/saturn-return): Saturn back at its birth place around 29, 59 and 88, and the returns of the other planets.
+- [Eclipses](https://3suns.app/eclipses): New and Full Moons near the nodes, and what they mean when they fall on your chart.
+- [Retrograde planets](https://3suns.app/retrograde-planets): Why planets seem to move backwards, how often it happens, and how to read stations.
+- [Void of course Moon](https://3suns.app/void-of-course-moon): When the Moon makes no more aspects before leaving its sign, and why it matters for timing.
+- [Graphic ephemeris](https://3suns.app/graphic-ephemeris): A year of planetary motion as lines on a graph: transits at a glance.
+- [Electional astrology](https://3suns.app/electional-astrology): Choosing a good moment to begin: a wedding, a launch, a move or a signing.
+- [Annual profections](https://3suns.app/profections): One sign a year from the Ascendant: the house and the lord of each year of life.
+- [Firdaria](https://3suns.app/firdaria): The Persian planetary periods: 75 years of life ruled in turn by each planet.
+- [Zodiacal releasing](https://3suns.app/zodiacal-releasing): Vettius Valens's technique from the Lots of Spirit and Fortune: chapters, peaks and turning points.
+- [Planetary hours](https://3suns.app/planetary-hours): The day and night split into twelve unequal hours, each ruled by a planet in Chaldean order.
+- [Synastry](https://3suns.app/synastry): Two birth charts side by side: the aspects between them and where each lands in the other's houses.
+- [Composite chart](https://3suns.app/composite-chart): One chart for the relationship itself, made from the midpoints of two birth charts.
+- [Davison chart](https://3suns.app/davison-chart): A real chart for the moment and place halfway between two births.
+- [Astrocartography](https://3suns.app/astrocartography): Planetary lines on the world map: where each planet was rising, setting or overhead at your birth.
+- [Local space](https://3suns.app/local-space): Compass directions from your birthplace toward each planet, on the map and in your home.
+- [Relocated charts](https://3suns.app/relocation-chart): The birth chart cast for where you live now: same planets, new houses and angles.
+- [Vedic astrology](https://3suns.app/vedic-astrology): Jyotish in brief: the sidereal zodiac, the nine grahas, whole-sign houses and the South and North Indian charts.
+- [Nakshatras](https://3suns.app/nakshatras): The 27 lunar mansions of Vedic astrology: their degrees, lords and padas, and how to read them.
+- [Divisional charts](https://3suns.app/divisional-charts): The navamsa and the other vargas: sixteen charts made by dividing each sign, each for one area of life.
+- [Vimshottari dasha](https://3suns.app/vimshottari-dasha): The 120-year cycle of planetary periods that times a Vedic chart: mahadashas and antardashas.
+
 ## Key facts
 
 - Systems: macOS 11 Big Sur or later (Apple Silicon or Intel; signed by Karia LLC and notarized by Apple) and 64-bit Windows 10 or 11, including Windows tablets. No iPad or Android app yet.
