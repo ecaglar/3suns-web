@@ -53,6 +53,7 @@ Plain guides to astrology techniques: what each one is, why astrologers use it a
 - [Firdaria](https://3suns.app/firdaria): The Persian planetary periods: 75 years of life ruled in turn by each planet.
 - [Zodiacal releasing](https://3suns.app/zodiacal-releasing): Vettius Valens's technique from the Lots of Spirit and Fortune: chapters, peaks and turning points.
 - [Planetary hours](https://3suns.app/planetary-hours): The day and night split into twelve unequal hours, each ruled by a planet in Chaldean order.
+- [Circumambulations](https://3suns.app/circumambulations): The Ascendant directed through the bounds: the distributor and partner of every stretch of life.
 - [Synastry](https://3suns.app/synastry): Two birth charts side by side: the aspects between them and where each lands in the other's houses.
 - [Composite chart](https://3suns.app/composite-chart): One chart for the relationship itself, made from the midpoints of two birth charts.
 - [Davison chart](https://3suns.app/davison-chart): A real chart for the moment and place halfway between two births.
