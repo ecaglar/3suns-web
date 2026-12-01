@@ -1,5 +1,5 @@
 /* 3suns website: downloads, the Mac menu, the theme switch, the kinds of chart, the feature tour,
-   the report fan and the reveals. Used by index.html and download.html; every part checks that its
+   the report fan, the reveals and the picture viewer. Used by every page; every part checks that its
    elements are on the page. */
 (function () {
   "use strict";
@@ -291,4 +291,151 @@
       }, { threshold: 0.3 }).observe(fan);
     }
   }
+
+  /* ---------- picture viewer ----------
+     A click (or Enter) on an app screen or a report page opens it over the page as large as the screen allows, with
+     its caption. When the screen is still smaller than the picture, a click on it (or the magnifier) shows it larger
+     to drag or scroll around; Esc, the cross or a click beside the picture closes the viewer. */
+  var lb = null, lbImg, lbCap, lbStage, lbZoom, lbBack = null, lbDrag = null;
+  var ICON_IN = '<svg class="in" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20M10.5 7.5v6M7.5 10.5h6"/></svg>';
+  var ICON_OUT = '<svg class="out" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20M7.5 10.5h6"/></svg>';
+  function lbCaption(img) {
+    // the figure's caption without its buttons; a detail picture, or a caption that is only a label, gives way to the alt text
+    var fig = img.closest && img.closest("figure"), cap = fig && $("figcaption", fig), alt = img.getAttribute("alt") || "", text = "";
+    if (cap) {
+      cap = cap.cloneNode(true);
+      $$("button, [role=group]", cap).forEach(function (x) { x.parentNode.removeChild(x); });
+      text = cap.textContent.replace(/\s+/g, " ").trim();
+    }
+    if (alt && (img.classList.contains("float") || text.length < 40)) return alt;
+    return text || alt;
+  }
+  function lbZoomed() { return lb.classList.contains("zoomed"); }
+  function lbFull() {
+    // full size; on a phone held upright a wide screen shot fills the height instead, to slide sideways
+    var nw = lbImg.naturalWidth, nh = lbImg.naturalHeight, sw = lb.clientWidth, sh = lb.clientHeight;
+    return sh > sw && nw > nh ? Math.min(nw, Math.round(sh * nw / nh)) : nw;
+  }
+  function lbCheck() {
+    // the larger view is offered only when it shows the picture clearly larger than it is shown now
+    if (!lb || lb.hidden || lbZoomed()) return;
+    var can = lbImg.naturalWidth > 0 && lbFull() > lbImg.clientWidth * 1.15;
+    lb.classList.toggle("can-zoom", can);
+    lbZoom.hidden = !can;
+  }
+  function lbSetZoom(on, e) {
+    var r = lbImg.getBoundingClientRect(), s = lbStage.getBoundingClientRect();
+    // the point to keep in place: the one clicked, or the middle
+    var px = e && e.clientX != null ? e.clientX : r.left + r.width / 2, py = e && e.clientY != null ? e.clientY : r.top + r.height / 2;
+    var fx = Math.min(1, Math.max(0, (px - r.left) / (r.width || 1))), fy = Math.min(1, Math.max(0, (py - r.top) / (r.height || 1)));
+    lb.classList.toggle("zoomed", on);
+    lbZoom.setAttribute("aria-pressed", on ? "true" : "false");
+    lbZoom.setAttribute("aria-label", on ? "Fit to the screen" : "Zoom in");
+    if (on) {
+      lbImg.style.width = lbFull() + "px";
+      lbStage.scrollLeft = fx * lbImg.offsetWidth + lbImg.offsetLeft - (px - s.left);
+      lbStage.scrollTop = fy * lbImg.offsetHeight + lbImg.offsetTop - (py - s.top);
+    } else {
+      lbImg.style.width = "";
+      lbStage.scrollLeft = 0;
+      lbStage.scrollTop = 0;
+      lbCheck();
+    }
+  }
+  function closeLb() {
+    if (!lb || lb.hidden) return;
+    lb.classList.remove("on");
+    document.documentElement.classList.remove("lb-open");
+    setTimeout(function () {
+      if (lb.classList.contains("on")) return;
+      lb.hidden = true;
+      lbSetZoom(false);
+      lbImg.removeAttribute("src");
+    }, reduce ? 0 : 180);
+    if (lbBack && lbBack.focus) lbBack.focus({ preventScroll: true });
+  }
+  function buildLb() {
+    lb = document.createElement("div");
+    lb.className = "lb";
+    lb.hidden = true;
+    lb.setAttribute("role", "dialog");
+    lb.setAttribute("aria-modal", "true");
+    lb.innerHTML =
+      '<div class="lb-stage"><img class="lb-img" alt=""></div>' +
+      '<p class="lb-cap" id="lb-cap"></p>' +
+      '<div class="lb-bar">' +
+        '<button type="button" class="lb-btn lb-zoom" aria-pressed="false" aria-label="Zoom in">' + ICON_IN + ICON_OUT + '</button>' +
+        '<button type="button" class="lb-btn lb-x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+      '</div>';
+    document.body.appendChild(lb);
+    lbStage = $(".lb-stage", lb); lbImg = $(".lb-img", lb); lbCap = $(".lb-cap", lb); lbZoom = $(".lb-zoom", lb);
+    lbImg.addEventListener("load", lbCheck);
+    window.addEventListener("resize", lbCheck);
+    $(".lb-x", lb).addEventListener("click", closeLb);
+    lbZoom.addEventListener("click", function () { lbSetZoom(!lbZoomed()); });
+    lb.addEventListener("click", function (e) {
+      if (e.target.closest && e.target.closest(".lb-bar")) return;
+      if (lbDrag && lbDrag.moved) return;           // the end of a drag is not a click
+      if (lbZoomed()) { lbSetZoom(false, e); return; }
+      if (e.target === lbImg && lb.classList.contains("can-zoom")) { lbSetZoom(true, e); return; }
+      closeLb();
+    });
+    // with a mouse, the full-size picture is dragged around; touch screens scroll it natively
+    lbStage.addEventListener("pointerdown", function (e) {
+      if (!lbZoomed() || e.pointerType !== "mouse" || e.button !== 0) { lbDrag = null; return; }
+      lbDrag = { x: e.clientX, y: e.clientY, l: lbStage.scrollLeft, t: lbStage.scrollTop, moved: false };
+      e.preventDefault();
+    });
+    window.addEventListener("pointermove", function (e) {
+      if (!lbDrag || !lbZoomed() || e.pointerType !== "mouse") return;
+      var dx = e.clientX - lbDrag.x, dy = e.clientY - lbDrag.y;
+      if (!lbDrag.moved && Math.abs(dx) + Math.abs(dy) > 4) { lbDrag.moved = true; lb.classList.add("drag"); }
+      if (lbDrag.moved) { lbStage.scrollLeft = lbDrag.l - dx; lbStage.scrollTop = lbDrag.t - dy; }
+    });
+    window.addEventListener("pointerup", function () {
+      if (!lbDrag) return;
+      lb.classList.remove("drag");
+      var d = lbDrag;
+      setTimeout(function () { if (lbDrag === d) lbDrag = null; }, 0);
+    });
+    lb.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { e.preventDefault(); closeLb(); }
+      else if (e.key === "Tab") {            // keep the keyboard inside the viewer
+        var btns = $$(".lb-btn", lb).filter(function (b) { return !b.hidden; });
+        var i = btns.indexOf(document.activeElement);
+        e.preventDefault();
+        btns[(i + (e.shiftKey ? btns.length - 1 : 1)) % btns.length].focus();
+      }
+    });
+  }
+  function openLb(img) {
+    if (!lb) buildLb();
+    var cap = lbCaption(img);
+    lbBack = img;
+    lb.classList.remove("zoomed", "can-zoom");
+    lbZoom.hidden = true;
+    lbImg.style.width = "";
+    lbImg.src = img.currentSrc || img.src;
+    lbImg.alt = img.getAttribute("alt") || "";
+    lbCap.textContent = cap;
+    if (cap) { lb.setAttribute("aria-labelledby", "lb-cap"); lb.removeAttribute("aria-label"); }
+    else { lb.setAttribute("aria-label", "Enlarged picture"); lb.removeAttribute("aria-labelledby"); }
+    lb.hidden = false;
+    document.documentElement.classList.add("lb-open");
+    lbCheck();
+    requestAnimationFrame(function () { lb.classList.add("on"); $(".lb-x", lb).focus({ preventScroll: true }); lbCheck(); });
+  }
+  $$(".win > img, .fan > img.page").forEach(function (img) {
+    img.classList.add("zoomable");
+    if (img.parentNode.classList.contains("win")) img.parentNode.classList.add("can-zoom");
+    img.setAttribute("tabindex", "0");
+    img.setAttribute("role", "button");
+    img.setAttribute("aria-haspopup", "dialog");
+    var alt = img.getAttribute("alt");
+    img.setAttribute("aria-label", alt ? "Enlarge: " + alt : "Enlarge this picture");
+    img.addEventListener("click", function () { openLb(img); });
+    img.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLb(img); }
+    });
+  });
 })();
