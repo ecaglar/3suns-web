@@ -299,10 +299,11 @@ a.pill:hover { color: inherit; border-color: var(--paper-ink-2); }
 .kind-rows { display: flex; flex-direction: column; border-bottom: 1px solid var(--line); }
 .kind-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 0; border-top: 1px solid var(--line); }
 .kind-row > span { flex: 0 0 112px; font: 0.75rem var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.kind-row { padding-left: 120px; } .kind-row > span { margin-left: -120px; } /* a wrapped button lines up under the first one */
 .kind-btn { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(205, 198, 255, 0.3); background: transparent; color: var(--ink); font-size: 0.9375rem; font-weight: 500; transition: background-color 0.2s ease, border-color 0.2s ease; }
 .kind-btn:hover { border-color: var(--gold); }
 .kind-btn[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--on-gold); }
-@media (max-width: 640px) { .kind-row > span { flex-basis: 100%; } }
+@media (max-width: 640px) { .kind-row { padding-left: 0; } .kind-row > span { flex-basis: 100%; margin-left: 0; } }
 
 /* ---------- feature tour ---------- */
 .tour { margin-top: clamp(36px, 4vw, 60px); display: flex; flex-wrap: wrap; align-items: flex-start; gap: 36px 48px; }
