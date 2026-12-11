@@ -200,7 +200,7 @@
       }, reduce ? 0 : 200);
     });
   });
-  if (shot) setTimeout(function () { preload("img/app-paper.webp"); }, 5000);
+  if (shot) setTimeout(function () { preload("img/app-" + (shot.getAttribute("data-shot") === "paper" ? "natal" : "paper") + ".webp"); }, 5000);
 
   /* ---------- kinds of chart: one wheel, switched by the buttons beside it ---------- */
   var kindFig = $("#kind-fig");
