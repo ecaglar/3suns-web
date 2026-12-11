@@ -626,3 +626,173 @@ img.zoomable:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px
 .lb.zoomed .lb-zoom .in { display: none; }
 .lb.zoomed .lb-zoom .out { display: inline; }
 html.lb-open { overflow: hidden; }
+
+/* =====================================================================================================
+   LIGHTER (proposal, 2026-12-11): the whole site in the app's Paper palette.
+   No night bands: the sections that were night are soft paper tints with straight edges; the three suns
+   are flat and pale; headings are a size smaller; solid ink rules become hairlines; primary buttons take
+   the app's own brown (the colour of "New chart" in Paper). Inside a former night band the night tokens
+   are remapped to paper ones, so every rule written for the bands still works.
+   ===================================================================================================== */
+:root {
+  --paper: #fcfaf6;
+  --paper-2: #f5f0e7;
+  --paper-hi: #fffdf8;            /* the app's Paper canvas: wheel pictures sit on it without an edge */
+  --paper-line: rgba(60, 45, 25, 0.11);
+  --paper-line-2: rgba(60, 45, 25, 0.19);
+  --paper-ink: #221d17;
+  --paper-ink-2: #6d6455;
+  --paper-ink-3: #9a907f;
+  --paper-accent: #8a5a1d;
+  --accent-dark: #6f4714;
+  --sun-gold: #f1e1c0;
+  --sun-coral: #f5d3c5;
+  --sun-lilac: #e0d8fa;
+  --step-5: clamp(2.6rem, 1.5rem + 3.4vw, 4.4rem);
+  --step-4: clamp(2.1rem, 1.4rem + 2.2vw, 3.25rem);
+  --step-3: clamp(1.6rem, 1.3rem + 1vw, 2.125rem);
+  --sec: clamp(56px, 6vw, 88px);
+  --band: clamp(56px, 6vw, 88px);
+}
+html, body { background: var(--paper); }
+body { color: var(--paper-ink); }
+h2 em, h3 em { color: var(--paper-ink-2); }
+.eyebrow { letter-spacing: 0.12em; }
+.dot.sun-gold { background: #dcae5c; }
+.dot.sun-coral { background: #e58a6b; }
+.dot.sun-lilac { background: #a48ff0; }
+
+/* former night bands */
+.band, .band--app, .band--end, .band--top {
+  background: var(--paper-2); color: var(--paper-ink); color-scheme: light; border-radius: 0;
+  border-top: 1px solid var(--paper-line); border-bottom: 1px solid var(--paper-line);
+  --ink: var(--paper-ink); --ink-2: var(--paper-ink-2); --ink-3: var(--paper-ink-3);
+  --line: var(--paper-line); --line-2: var(--paper-line-2);
+  --night-1: var(--paper-2); --night-2: var(--paper-hi); --night-3: #efe7d9;
+  --gold: var(--paper-accent); --gold-hi: var(--accent-dark);
+  --fire: #d0623d; --earth: #5f9a3c; --air: #b8962a; --water: #3f86c8; --hard: #c0392b; --soft: #1d6fa5;
+}
+.band--app { background: var(--paper-hi); }
+.band--end { border-bottom: 0; }
+.band--top { border-top: 0; }
+.band h1 em, .band h2 em, .band h3 em { color: var(--paper-ink-2); }
+.band .eyebrow, .band a { color: var(--paper-accent); }
+.band a:hover { color: var(--paper-ink); }
+.band ::selection { color: var(--paper-ink); }
+
+/* buttons: the app's brown for the one main action, hairline outlines for the rest */
+.btn-night, .btn-night:hover, .nav--night:not(.scrolled) .btn-night { background: var(--paper-accent); color: #fff; }
+.btn-night:hover, .nav--night:not(.scrolled) .btn-night:hover { background: var(--accent-dark); }
+.btn-gold, .btn-gold:hover, .band a.btn-gold, .band a.btn-gold:hover { background: var(--paper-accent); color: #fff; }
+.btn-gold:hover, .band a.btn-gold:hover { background: var(--accent-dark); }
+.btn-ghost, .btn-ghost:hover, .band a.btn-ghost, .band a.btn-ghost:hover { color: var(--paper-ink); border-color: var(--paper-line-2); }
+.btn-ghost:hover, .band a.btn-ghost:hover { background: rgba(60, 45, 25, 0.05); }
+.btn-lg, .inst, .inst-split { height: 52px; min-height: 52px; }
+.inst-split, .inst { border-width: 1px; border-color: var(--paper-line-2); }
+.inst-split.is-you, .inst.is-you, .inst.is-you:hover { background: var(--paper-accent); border-color: var(--paper-accent); color: #fff; }
+.inst.is-you:hover, .inst-split.is-you .inst-main:hover, .inst-split.is-you .inst-more:hover { background: var(--accent-dark); }
+.is-you > .inst-dl, .is-you > .inst-main > .inst-dl { stroke: #f6dfb4; }
+.inst:hover, .inst-main:hover, .inst-more:hover { background: rgba(60, 45, 25, 0.05); }
+.inst-menu { box-shadow: 0 24px 50px -24px rgba(80, 60, 30, 0.35); }
+.inst-menu a:hover, .inst-menu a:focus-visible { background: rgba(138, 90, 29, 0.08); }
+
+/* nav: light everywhere, also over the top of the inner pages */
+.nav.scrolled { background: rgba(252, 250, 246, 0.9); }
+.nav-links a { color: var(--paper-ink-2); }
+.nav--night:not(.scrolled) .brand { color: var(--paper-ink); }
+.nav--night:not(.scrolled) .nav-links a { color: var(--paper-ink-2); }
+.nav--night:not(.scrolled) .nav-links a:hover { color: var(--paper-ink); }
+.nav--night:not(.scrolled) :focus-visible { outline-color: var(--paper-accent); }
+
+/* hero: the light wheel on a pale flat sun, thin orbits */
+.pill { background: var(--paper-hi); border-color: var(--paper-line); }
+.lede { font-size: 1.125rem; }
+.trust { border-top-color: var(--paper-line); color: var(--paper-ink-2); }
+.eclipse .sun-gold { right: -14%; top: -2%; width: 84%; }
+.eclipse .sun-coral { width: 9%; left: 6%; top: 6%; }
+.eclipse .sun-lilac { width: 6%; }
+.orbit { border-color: rgba(60, 45, 25, 0.08); }
+.orbit.o2 { border-color: rgba(60, 45, 25, 0.06); }
+.wheel-stack { filter: drop-shadow(0 22px 36px rgba(80, 60, 30, 0.16)); }
+.wheel-stack .layers { clip-path: circle(45.2% at 50% 50%); }
+.wheel-in { animation: wheelIn 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s both; }
+@keyframes wheelIn { from { opacity: 0; transform: rotate(-14deg) scale(0.96); } }
+@media (prefers-reduced-motion: reduce) { .wheel-in { animation: none; } }
+
+/* numbers and section rules: hairlines, smaller figures */
+.ruler { height: 10px; opacity: 0.45; }
+.specs, .bring-grid, .tour-rail { border-top: 1px solid var(--paper-line-2); }
+.spec dd { font-size: clamp(2.25rem, 1.6rem + 1.6vw, 3rem); }
+.group { border-top: 1px solid var(--paper-line-2); }
+
+/* windows (app pictures): paper canvas, soft shadow */
+.win { background: var(--paper-hi); box-shadow: 0 0 0 1px rgba(60, 45, 25, 0.1), 0 30px 60px -32px rgba(80, 60, 30, 0.3); }
+.panel .float { box-shadow: 0 0 0 1px rgba(60, 45, 25, 0.14), 0 22px 44px -16px rgba(80, 60, 30, 0.38); }
+.pin { box-shadow: 0 0 0 2px #fff, 0 0 0 5px rgba(138, 90, 29, 0.16); background: var(--paper-accent); color: #fff; }
+.legend .n { background: var(--paper-accent); color: #fff; }
+.plate > .sun { width: 22%; right: -4%; top: -10%; }
+.tour-stage > .sun { width: 16%; }
+.theme-switch { background: var(--paper-2); border-color: var(--paper-line); }
+.ts-btn.is-on { background: var(--paper-hi); color: var(--paper-ink); box-shadow: 0 1px 2px rgba(60, 45, 25, 0.16), 0 0 0 1px var(--paper-line); }
+.ts-dot.night { background: #141a33; box-shadow: none; }
+.ts-dot.paper { background: var(--paper-hi); box-shadow: 0 0 0 1.5px #c9b48f; }
+
+/* charts: the Paper wheels sit on the same paper as the section */
+.kinds { margin-top: clamp(32px, 4vw, 56px); }
+.kind-fig img { border-radius: 0; }
+.kind-btn { border-color: var(--paper-line-2); color: var(--paper-ink); }
+.kind-btn:hover { border-color: var(--paper-accent); }
+.kind-btn[aria-pressed="true"] { background: var(--paper-accent); border-color: var(--paper-accent); color: #fff; }
+
+/* feature tour */
+.tour-rail button.is-on { background: var(--paper-2); color: var(--paper-ink); box-shadow: inset 2px 0 0 var(--paper-accent); }
+.tour-rail button.is-on i { color: var(--paper-accent); }
+.tour-rail button:hover { background: rgba(60, 45, 25, 0.04); }
+.new { background: rgba(138, 90, 29, 0.1); color: var(--paper-accent); }
+.chips li { border-color: var(--paper-line); background: var(--paper-hi); color: var(--paper-ink-2); }
+
+/* accuracy */
+.speculum { background: var(--paper-hi); border-color: var(--paper-line); box-shadow: 0 20px 40px -30px rgba(80, 60, 30, 0.3); }
+.speculum thead th { border-bottom-color: var(--paper-line-2); }
+.speculum .d { color: #2f8a5f; }
+
+/* live sky wheel on paper */
+.w-disc, .w-core { fill: var(--paper-hi); }
+.w-div { stroke: rgba(60, 45, 25, 0.16); }
+.w-ring { stroke: rgba(60, 45, 25, 0.32); }
+.w-ring.faint { stroke: rgba(60, 45, 25, 0.1); }
+.w-axis { stroke: rgba(60, 45, 25, 0.08); }
+.w-ticks .t1 { stroke: rgba(60, 45, 25, 0.2); }
+.w-ticks .t5 { stroke: rgba(60, 45, 25, 0.4); }
+.w-seg { opacity: 0.12; }
+@keyframes segIn { from { opacity: 0; } to { opacity: 0.12; } }
+.pl-sun .pl-glyph { fill: #b07a1e; filter: none; }
+.pl-moon .pl-glyph { fill: #5f7f9e; }
+.pl-mark { stroke: rgba(60, 45, 25, 0.25); }
+.chip3d, .sky-tip { background: var(--paper-hi); border: 1px solid var(--paper-line); box-shadow: 0 12px 30px -12px rgba(80, 60, 30, 0.3); color: var(--paper-ink-2); }
+.chip3d b, .chip3d .num { color: var(--paper-ink); }
+.live { background: #2f9b6a; box-shadow: none; }
+
+/* reports */
+.fan > .sun { inset: 8%; }
+.page { box-shadow: 0 20px 44px -20px rgba(80, 60, 30, 0.4); }
+.page.p2 { box-shadow: 0 28px 56px -22px rgba(80, 60, 30, 0.45); }
+.rt-name::before { background: #dcae5c; }
+
+/* closing and footer */
+.closing-copy h1, .closing-copy h2 { font-size: clamp(2.6rem, 1.6rem + 3vw, 4rem); }
+.suns3 { width: clamp(120px, 16vw, 220px); }
+.suns3 .sun-gold { background: #e9c47e; }
+.suns3 .sun-coral { background: #ec9c80; }
+.suns3 .sun-lilac { background: #b7a5f4; }
+.dl-card { background: var(--paper-hi); border-color: var(--paper-line); }
+.dl-card.is-you { border-color: rgba(138, 90, 29, 0.45); }
+.dl-you { background: rgba(138, 90, 29, 0.1); color: var(--paper-accent); }
+
+/* toast and picture viewer */
+.toast { background: var(--paper-hi); border-color: var(--paper-line-2); color: var(--paper-ink); box-shadow: 0 20px 50px -20px rgba(80, 60, 30, 0.4); }
+.lb { background: rgba(250, 247, 241, 0.97); color: var(--paper-ink); }
+.lb-cap { color: var(--paper-ink-2); }
+.lb-btn { background: var(--paper-hi); box-shadow: 0 0 0 1px var(--paper-line-2); color: var(--paper-ink); }
+.lb-btn:hover { background: var(--paper-2); }
+.dlh-steps li::before { background: var(--paper-accent); color: #fff; }
