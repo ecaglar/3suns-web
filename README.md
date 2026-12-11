@@ -16,14 +16,14 @@ repository root as the site, `.assetsignore` keeps the maintenance files out of 
 answers `/ingest/*` (the analytics proxy below). Do not add a `functions/` folder: the Workers build stops on
 it.
 
-The look is "Daylight": the pages are set in the app's Paper palette, so the app's Night windows read as
-objects on them, and night returns in three bands with a curved horizon. The logo's three suns are the only
-accents. There are two pages:
+The look is "Daylight", lightened in December 2026: every page is set in the app's Paper palette, the former
+night bands are soft paper tints with hairline edges, the app pictures are Paper-theme captures, and the
+logo's three suns are flat, pale discs. The colours are the "LIGHTER" block at the end of `css/site.css`,
+which overrides the older tokens and band rules above it. There are two main pages:
 
 - `index.html`, the product demo: a hero with the download buttons (one Mac button with a menu for Apple
   Silicon or Intel; Windows) beside the chart wheel in front of the gold sun, the figures, the workspace with
-  four numbered points and a Night/Paper switch, the wheel in six layers and one wheel that switches between
-  the 14 kinds of chart, a 17-part feature tour, the accuracy table with the live sky wheel, the reports, and
+  four numbered points and a Paper/Night switch, one wheel that switches between the kinds of chart, a 17-part feature tour, the accuracy table with the live sky wheel, the reports, and
   a closing band with the download buttons.
 - `download.html`, for visitors who are about to install: a card per system, the questions, and the full
   feature list.
@@ -39,7 +39,7 @@ accents. There are two pages:
 | `wrangler.jsonc`, `.assetsignore` | how Cloudflare deploys the site, and the files it leaves out |
 | `worker/index.js` | the Worker script: passes `/ingest/*` on to PostHog; everything else is a static file |
 | `solar-fire.html`, `primary-directions.html`, `mac.html` | guide pages for searches astrologers make (3suns.app/solar-fire, 3suns.app/primary-directions, 3suns.app/mac): plain text, screens and questions, in the legal column style; their FAQPage data is built from the questions on the page, so keep both in step. Linked from every footer, the home page and the download FAQ |
-| `learn.html` and one page per technique (`transits.html`, `profections.html` and so on) | the learning pages (3suns.app/learn): what each technique is, why astrologers use it, how to read it, then how 3suns does it, with a screen from the app in `img/learn/`. Built by `build_learn.py` (kept outside the repo, in the project files under website/learn-pages), which also rewrites their entries in `sitemap.xml` and the Learn section of `llms.txt`; edit the content there and rebuild rather than editing the HTML. Linked from the nav (Learn) and every footer (Learn astrology) |
+| `learn.html` and one page per technique (`transits.html`, `profections.html` and so on) | the learning pages (3suns.app/learn): what each technique is, why astrologers use it, how to read it, then how 3suns does it, with a screen from the app in `img/guides/` (Paper theme). Built by `build_learn.py` (kept outside the repo, in the project files under website/learn-pages), which also rewrites their entries in `sitemap.xml` and the Learn section of `llms.txt`; edit the content there and rebuild rather than editing the HTML. Linked from the nav (Learn) and every footer (Learn astrology) |
 | `img/g-*.webp` | the screens of the guide pages (the Solar Fire import, fictional charts) |
 | `privacy.html` | the privacy policy (3suns.app/privacy), linked in every footer; it has the switch that turns analytics off for a browser. Update it, and its date, whenever the app or the site starts sending something new |
 | `404.html` | the page for addresses that do not exist (answered with status 404, not indexed) |
@@ -51,10 +51,10 @@ accents. There are two pages:
 | `js/astronomy.browser.min.js` | Astronomy Engine 2.1.19 (MIT licence, header kept), used only by the live wheel |
 | `js/glyphs.js` | the astrology glyph outlines the app itself uses (from DejaVu Sans) |
 | `fonts/` | Cormorant Garamond and Inter, self-hosted (SIL Open Font License files next to them) |
-| `img/app-*.webp` | the workspace in the night and paper themes (the window in the Workspace section) |
-| `img/l-*.webp` | one multiwheel as six transparent layers (zodiac, houses, planets, aspects, progressions, transits): stacked in the hero, and one by one in the six-step strip of the Charts section |
-| `img/w-*.webp` | the 14 chart wheels the Charts section switches between |
-| `img/t-*.webp`, `img/d-*.webp` | feature tour: the window of each feature and the detail that sits in front of it |
+| `img/app-*.webp` | the workspace in the paper and night themes (the window in the Workspace section; `app-natal` is the Night one) |
+| `img/light/*.webp` | the Paper-theme pictures used since December 2026: `w-*` the chart wheels of the Charts section and the hero, `t-*` and `d-*` the feature tour windows and the details in front of them (also the Primary directions guide) |
+| `img/guides/*.webp` | the Paper-theme screens of the learning pages (1920 × 1200) |
+| `img/l-*.webp`, `img/w-*.webp`, `img/t-*.webp`, `img/d-*.webp` | the Night-theme pictures of the earlier Daylight look; no page uses them now except `w-mono` (the black-and-white wheel) |
 | `img/s-*.webp` | small screens of the previous design's moving wall; not used by the Daylight pages |
 | `img/r-*.webp` | report pages (three per report, for the fan in the Reports section) |
 | `img/og-daylight.jpg` | the link preview image (1200 × 630), rendered from the hero |

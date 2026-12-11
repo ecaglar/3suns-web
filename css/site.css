@@ -1,15 +1,10 @@
 /* 3suns website */
-@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-500-italic.woff2") format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
-@font-face { font-family: "Inter"; src: url("../fonts/inter-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inter"; src: url("../fonts/inter-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inter"; src: url("../fonts/inter-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 
-/* Layout: daylight. The page is set in the app's Paper palette, so the app's Night windows read as objects
-   on it. Night returns in bands with a curved horizon (the charts, the accuracy table, the downloads).
-   The logo's three suns are the only accents: large discs behind the product, small dots beside the labels.
-   Colours and fonts are the tokens below; both pages (index.html, download.html) use this one file. */
+/* Layout: daylight, lightened (2026-12-11). Every page is set in the app's Paper palette and shows the app in
+   its Paper theme. The rules below were written for a paper page with night bands; the "LIGHTER" block at the
+   end of this file turns the bands into soft paper tints and remaps their night tokens, so edit colours there.
+   The logo's three suns are the only accents: pale discs behind the product, small dots beside the labels.
+   Every page (index, download, learn and the guides) uses this one file. */
 :root {
   color-scheme: light;
   --night-0: #080b17;
@@ -628,7 +623,7 @@ img.zoomable:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px
 html.lb-open { overflow: hidden; }
 
 /* =====================================================================================================
-   LIGHTER (proposal, 2026-12-11): the whole site in the app's Paper palette.
+   LIGHTER (2026-12-11): the whole site in the app's Paper palette. This block overrides the rules above.
    No night bands: the sections that were night are soft paper tints with straight edges; the three suns
    are flat and pale; headings are a size smaller; solid ink rules become hairlines; primary buttons take
    the app's own brown (the colour of "New chart" in Paper). Inside a former night band the night tokens
