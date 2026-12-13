@@ -9,7 +9,9 @@
 - [Solar Fire charts](https://3suns.app/solar-fire): how Solar Fire chart files (.SFcht) open in 3suns on Mac and Windows, what comes across, in four steps
 - [Primary directions](https://3suns.app/primary-directions): the six methods, eight keys, latitude choices, significators and promissors, and how the arcs are checked
 - [3suns for Mac](https://3suns.app/mac): native builds for Apple Silicon and Intel, macOS 11 or later, notarized by Apple, which version to choose, offline use and updates
-- [Privacy policy](https://3suns.app/privacy): charts stay on the user's computer; the app only goes online for its licence key and updates; the website counts visits without cookies
+- [Privacy policy](https://3suns.app/privacy): charts stay on the user's computer; the app only goes online for its licence (including the 14-day trial) and updates; the website counts visits without cookies
+- [Buy](https://3suns.app/buy): a 3suns licence, one computer for a year, after a 14-day trial
+- [Terms of sale and licence](https://3suns.app/terms) and [Refund policy](https://3suns.app/refund): sold by Karia LLC through Paddle (Merchant of Record), 30-day money-back
 
 ## Learn
 
