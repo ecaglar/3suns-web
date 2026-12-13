@@ -118,4 +118,11 @@
       file_url: a.href
     }, { transport: "sendBeacon", send_instantly: true });
   }, true);
+
+  /* the "email for a 2-week trial key" links carry data-trial-key="hero" | "closing" | "download_page" | "faq" */
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[data-trial-key]") : null;
+    if (!a) return;
+    window.posthog.capture("trial_key_clicked", { placement: a.getAttribute("data-trial-key") }, { transport: "sendBeacon", send_instantly: true });
+  }, true);
 })();
