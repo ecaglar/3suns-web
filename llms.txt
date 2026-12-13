@@ -1,6 +1,6 @@
 # 3suns
 
-> 3suns is professional astrology software for Mac and Windows, published by Karia LLC. Charts, forecasts, traditional timing, primary directions, astrocartography, Vedic charts and client reports in one window, with planet positions checked to 0.01 arc seconds against the Swiss Ephemeris. It runs natively on Macs with Apple Silicon or Intel and on Windows 10 or 11. Charts are kept on the user's computer; no account is needed. A licence key is required; a 2-week trial key is available by email from hello@karia.cc.
+> 3suns is professional astrology software for Mac and Windows, published by Karia LLC. Charts, forecasts, traditional timing, primary directions, astrocartography, Vedic charts and client reports in one window, with planet positions checked to 0.01 arc seconds against the Swiss Ephemeris. It runs natively on Macs with Apple Silicon or Intel and on Windows 10 or 11. Charts are kept on the user's computer; no account is needed. Every copy starts with a 14-day trial on its own computer, then a licence is bought or a key entered.
 
 ## Pages
 
