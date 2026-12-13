@@ -803,11 +803,15 @@ h2 em, h3 em { color: var(--paper-ink-2); }
 @media (max-width: 640px) { .try-box { grid-template-columns: 1fr; } }
 
 /* buy page (buy.html): the licence card; the price and the checkout button show once js/config.js has a shop */
-.buy-card { padding: clamp(22px, 3vw, 32px) clamp(20px, 3vw, 34px); border: 1px solid rgba(138, 90, 29, 0.35); border-radius: var(--radius); background: var(--paper-hi); }
-.buy-card h2 { margin-top: 0; font-size: 1.9rem; }
-.buy-card .buy-what { color: var(--paper-ink); }
-.buy-card .buy-price { margin-top: 14px; font-family: var(--display, inherit); font-size: 2.2rem; color: var(--paper-ink); }
-.buy-card .buy-price[hidden], .buy-card .buy-soon[hidden], .buy-card [data-buy-go][hidden] { display: none; }
-.buy-card .buy-soon { margin-top: 14px; padding: 12px 16px; border-radius: var(--radius); background: rgba(138, 90, 29, 0.08); color: var(--paper-ink); }
-.buy-card .buy-points { margin-top: 16px; }
+.buy-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: clamp(14px, 2vw, 22px); }
+.buy-card { display: flex; flex-direction: column; padding: clamp(22px, 3vw, 32px) clamp(20px, 3vw, 34px); border: 1px solid rgba(138, 90, 29, 0.35); border-radius: var(--radius); background: var(--paper-hi); }
+.buy-card h2 { margin-top: 4px; font-size: 1.9rem; }
+.buy-card .buy-tag { margin: 0; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #8a5a1d; }
+.buy-card .buy-price { margin-top: 10px; color: var(--paper-ink); }
+.buy-card .buy-price span { font-family: var(--display, inherit); font-size: 2.6rem; line-height: 1; }
+.buy-card .buy-what { color: var(--paper-ink); flex: 1; }
+.buy-card .btn { align-self: flex-start; margin-top: 14px; }
+.buy-card [data-buy-go][hidden], .buy-soon[hidden] { display: none; }
+.buy-soon { margin-top: clamp(16px, 2vw, 22px); padding: 12px 16px; border-radius: var(--radius); background: rgba(138, 90, 29, 0.08); color: var(--paper-ink); }
+.buy-points { margin-top: 16px; }
 .legal-links { margin-top: clamp(28px, 4vw, 40px); }
