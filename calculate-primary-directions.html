@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to calculate primary directions, with a worked example · 3suns</title>
+<meta name="description" content="Primary directions worked by hand: the speculum, right ascension, oblique ascension and semi-arcs, a direction to the Midheaven, the Ascendant and the Sun, the Naibod and Ptolemy keys, and why methods give different dates.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#fcfaf6">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to calculate primary directions">
+<meta property="og:description" content="A worked example, step by step: arcs to the Midheaven, the Ascendant and the Sun, and how a key turns them into dates.">
+<meta property="og:url" content="https://3suns.app/calculate-primary-directions">
+<meta property="og:site_name" content="3suns">
+<meta property="og:image" content="https://3suns.app/img/og-daylight.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="3suns, astrology software for Mac and Windows, with a natal chart wheel">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://3suns.app/img/og-daylight.jpg">
+<link rel="canonical" href="https://3suns.app/calculate-primary-directions">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/cormorant-garamond-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://3suns.app/calculate-primary-directions#page","url":"https://3suns.app/calculate-primary-directions","name":"How to calculate primary directions","description":"Primary directions worked by hand: the speculum, right ascension, oblique ascension and semi-arcs, a direction to the Midheaven, the Ascendant and the Sun, the Naibod and Ptolemy keys, and why methods give different dates.","isPartOf":{"@id":"https://3suns.app/#website"},"about":{"@type":"Thing","name":"Calculating primary directions"},"mentions":{"@id":"https://3suns.app/#app"},"publisher":{"@id":"https://3suns.app/#publisher"},"inLanguage":"en","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"3suns","item":"https://3suns.app/"},{"@type":"ListItem","position":2,"name":"Learn","item":"https://3suns.app/learn"},{"@type":"ListItem","position":3,"name":"Calculating primary directions","item":"https://3suns.app/calculate-primary-directions"}]}},{"@type":"FAQPage","@id":"https://3suns.app/calculate-primary-directions#faq","mainEntity":[{"@type":"Question","name":"What is the RAMC?","acceptedAnswer":{"@type":"Answer","text":"The right ascension of the Midheaven: the degree of the equator on the meridian at birth. It is the local sidereal time turned into degrees, 15° for each hour, and every direction is measured from it."}},{"@type":"Question","name":"Which key should I use?","acceptedAnswer":{"@type":"Answer","text":"Astrologers disagree. Naibod is the most used today, Ptolemy's degree for a year is the oldest, and the true solar arc follows the Sun's real motion after birth. Test each against past events in charts you know well, and keep the one that times them best."}},{"@type":"Question","name":"Do I need the planets' latitude?","acceptedAnswer":{"@type":"Answer","text":"Not for directions in zodiaco by the simplest rule, which takes each promissor's zodiac degree without latitude, as this page does. Taking the planet's own latitude, or Bianchini's rule for aspects, moves some dates, most for the Moon, by months."}},{"@type":"Question","name":"Why does a direction to the Ascendant depend on the birthplace?","acceptedAnswer":{"@type":"Answer","text":"Because the ascensional difference uses the latitude. The farther from the equator, the more the oblique ascension differs from the right ascension, and inside the polar circles some points never rise at all."}},{"@type":"Question","name":"Can I check a hand calculation in 3suns?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Speculum tab on the Directions screen gives each point's right ascension, declination, semi-arcs, oblique ascension and pole, and the list gives every arc to the minute, with the method and key you chose."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav nav--night" id="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="/" aria-label="3suns home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="bm1" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#ffe2a8"/><stop offset=".6" stop-color="#e2b467"/><stop offset="1" stop-color="#b9823a"/></radialGradient><radialGradient id="bm2" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#ffc0a3"/><stop offset=".6" stop-color="#ef8a6b"/><stop offset="1" stop-color="#c25f45"/></radialGradient><radialGradient id="bm3" cx=".38" cy=".35" r=".75"><stop offset="0" stop-color="#e6dcff"/><stop offset=".6" stop-color="#b39cff"/><stop offset="1" stop-color="#7e66d6"/></radialGradient></defs><circle cx="22" cy="37" r="14" fill="url(#bm1)"/><circle cx="43" cy="23" r="9.5" fill="url(#bm2)"/><circle cx="44" cy="47" r="7" fill="url(#bm3)"/></svg>
+      <span class="brand-name">3suns</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="/#workspace">Workspace</a>
+      <a href="/#charts">Charts</a>
+      <a href="/#features">Features</a>
+      <a href="/#accuracy">Accuracy</a>
+      <a href="/#reports">Reports</a>
+      <a href="/learn">Learn</a>
+      <a href="/download#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-night" href="/download">Download</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="band band--top dl-top" id="top">
+  <div class="wrap">
+    <div class="closing-row">
+      <div class="closing-copy">
+        <p class="eyebrow"><span class="dot sun-coral" aria-hidden="true"></span><a class="crumb" href="/learn">Learn</a> · Forecasting and timing</p>
+        <h1>Primary directions, <em>worked by hand.</em></h1>
+        <p>A primary direction is an arc of the turning sky, read as years of life. Working a few through by hand shows what every program does behind its list, and why two programs can give different dates. This guide follows three directions in one chart, from the speculum to the date.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec legal guide learn" id="guide">
+  <div class="wrap legal-wrap">
+
+    <div class="legal-short">
+      <h2>In short</h2>
+      <ul>
+        <li><b>The arc</b> is how far the sky must turn, measured along the equator, to carry the promissor to the significator's place.</li>
+        <li><b>To the Midheaven</b>, the arc is a difference in right ascension. <b>To the Ascendant</b>, a difference in oblique ascension.</li>
+        <li><b>To a planet</b>, in the Placidus method, the promissor is brought to the same fraction of its own semi-arc as the significator.</li>
+        <li><b>A key</b> turns the arc into years: Naibod 0°59′08″ a year, Ptolemy 1°. In 3suns every arc comes with the speculum behind it.</li>
+      </ul>
+    </div>
+
+    <h2 id="chart">The example chart</h2>
+    <p>Lena Hart, a fictional client, was born on 17 April 1994 at 06:23 in Lisbon, at 38°43′ N, 9°09′ W. Portugal kept Central European Time from 1992 to 1996, so that April its clocks were two hours ahead of Universal Time, and she was born at 04:23 UT. A direction is only as good as that kind of detail.</p>
+    <p>Her Ascendant is 16°11′ Pisces and her Midheaven 22°21′ Sagittarius. The Sun, at 26°56′ Aries, is just below the eastern horizon, about to rise, with Venus at 18°54′ Taurus below it. Neptune, at 23°20′ Capricorn, is in the south-east, in the 11th house.</p>
+    <p>The directions below are <b>direct</b>, <b>in zodiaco</b>, taking each promissor's zodiac degree without latitude, in the <b>Placidus semi-arc</b> method: the defaults in 3suns. For what the terms mean, start with the <a href="/primary-directions">primary directions</a> page.</p>
+
+    <h2 id="speculum">Step 1: the speculum</h2>
+    <p>Every direction starts from the speculum, a table of where each point stands against the equator and the birthplace. It needs the right ascension of the Midheaven (the <b>RAMC</b>), the latitude of the birthplace, and for each point:</p>
+    <ul>
+      <li><b>Right ascension (RA)</b>: its place along the equator, from 0° to 360°.</li>
+      <li><b>Declination</b>: how far north or south of the equator it is.</li>
+      <li><b>Ascensional difference (AD)</b>, from sin AD = tan(latitude) × tan(declination): how much earlier or later than a point on the equator it rises.</li>
+      <li><b>Oblique ascension (OA)</b> = RA − AD: the degree of the equator that rises with the point.</li>
+      <li><b>Semi-arcs</b>: the diurnal semi-arc, 90° + AD, is how far the sky turns between the point's rising and its culmination; the nocturnal semi-arc, 90° − AD, between its lowest point and its rising.</li>
+    </ul>
+
+    <div class="guide-table guide-table--plain" role="region" aria-label="Lena Hart&#x27;s speculum, in zodiaco: RAMC 261.68°, latitude 38.73° N" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Point</th><th scope="col">Degree</th><th scope="col">RA</th><th scope="col">Declination</th><th scope="col">AD</th><th scope="col">OA</th><th scope="col">Semi-arc</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Midheaven</th><td>22°21′ Sagittarius</td><td>261.68°</td><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row">Ascendant</th><td>16°11′ Pisces</td><td></td><td></td><td></td><td>351.68°</td><td></td></tr>
+          <tr><th scope="row">Sun</th><td>26°56′ Aries</td><td>25.00°</td><td>+10.38°</td><td>8.45°</td><td>16.55°</td><td>81.55° nocturnal</td></tr>
+          <tr><th scope="row">Venus</th><td>18°54′ Taurus</td><td>46.45°</td><td>+17.44°</td><td>14.59°</td><td>31.85°</td><td>75.41° nocturnal</td></tr>
+          <tr><th scope="row">Neptune</th><td>23°20′ Capricorn</td><td>295.18°</td><td>−21.42°</td><td>−18.34°</td><td>313.52°</td><td>71.66° diurnal</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>The oblique ascension of the Ascendant is always the RAMC plus 90°, here 351.68°.</p>
+
+    <h2 id="mc">Step 2: a direction to the Midheaven</h2>
+    <p>The Midheaven is the meridian, and the sky turns along the equator, so this is the simplest direction: the arc is the promissor's right ascension minus the RAMC. A point east of the meridian reaches it after the sky has turned through that difference.</p>
+    <p>Neptune's degree has a right ascension of 295.18°, and the RAMC is 261.68°. <b>Arc = 295.18° − 261.68° = 33.50°</b>, or 33°30′: Neptune directed to the Midheaven.</p>
+
+    <h2 id="asc">Step 3: a direction to the Ascendant</h2>
+    <p>The Ascendant is the eastern horizon, and a point rises when its oblique ascension rises. The arc is the promissor's oblique ascension minus that of the Ascendant.</p>
+    <p>For the Sun, sin AD = tan 38.73° × tan 10.38° = 0.802 × 0.183 = 0.147, so AD = 8.45° and OA = 25.00° − 8.45° = 16.55°. <b>Arc = 16.55° + 360° − 351.68° = 24.87°</b>. The Sun, still below the horizon at birth, rises in the directed chart once the sky has turned 24.87°.</p>
+    <p>Directions to the Midheaven and the Ascendant come out the same in every method, because every method agrees where the meridian and the horizon are.</p>
+
+    <aside class="try-box" aria-label="Do this in 3suns">
+      <img class="try-pic" src="/img/light/t-directions.webp" width="1920" height="1200" alt="" loading="lazy">
+      <div class="try-copy">
+        <p class="eyebrow"><span class="dot sun-gold" aria-hidden="true"></span>Do this in 3suns</p>
+        <p>The Directions screen lists every direction with its date, age and arc, and the Speculum tab shows the right ascensions, declinations, semi-arcs and oblique ascensions behind them, so you can check each step of this page.</p>
+        <div class="dl-pair">
+          <a class="btn btn-gold dl-mac" data-dl="macArm" href="/download"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span>Download for Mac <small>(Apple Silicon)</small></span></a>
+          <a class="btn btn-ghost dl-win" data-dl="windows" href="/download"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span>Windows</span></a>
+        </div>
+        <p class="try-more"><a href="/download">Intel Macs and system requirements</a></p>
+      </div>
+    </aside>
+
+
+    <h2 id="planet">Step 4: a direction to a planet</h2>
+    <p>Between planets the methods part ways. In the Placidus semi-arc method, a point's place is the share of its semi-arc it has travelled between the meridian and the horizon, and the promissor is brought to the same share of its own semi-arc. Here Venus is directed to the Sun. Both are below the eastern horizon, between the IC and the Ascendant, where the nocturnal semi-arcs apply.</p>
+    <ol class="guide-steps">
+      <li><b>Where the Sun is.</b> RAMC − RA = 261.68° − 25.00° = 236.68°, which is 123.32° east of the Midheaven, and so 180° − 123.32° = <b>56.68° past the IC</b>.</li>
+      <li><b>The Sun's share.</b> Its nocturnal semi-arc is 81.55°, so it has come 56.68 ÷ 81.55 = <b>0.695</b> of the way from the IC to the Ascendant.</li>
+      <li><b>The same share for Venus.</b> Venus's nocturnal semi-arc is 75.41°, and 0.695 × 75.41° = <b>52.41° past the IC</b>.</li>
+      <li><b>Where Venus is now.</b> RAMC − RA = 261.68° − 46.45° = 215.23°, which is 144.77° east of the Midheaven, so Venus is 180° − 144.77° = <b>35.23° past the IC</b>.</li>
+      <li><b>The arc.</b> 52.41° − 35.23° = <b>17.18°</b>: Venus directed to the Sun.</li>
+    </ol>
+
+    <h2 id="key">Step 5: from arc to date</h2>
+    <p>A <b>key</b> turns degrees into years. Ptolemy took one degree for a year. Naibod took the Sun's mean daily motion, 0°59′08″, as the measure of a year, so each degree is a little more than a year. Divide the arc by the rate and add the years to the birth.</p>
+
+    <div class="guide-table guide-table--plain" role="region" aria-label="Lena Hart&#x27;s three directions with two keys" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Direction</th><th scope="col">Arc</th><th scope="col">Naibod</th><th scope="col">Ptolemy</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Venus conjunction Sun</th><td>17.18°</td><td>age 17.43, 21 Sep 2011</td><td>age 17.18, 21 Jun 2011</td></tr>
+          <tr><th scope="row">Sun conjunction Ascendant</th><td>24.87°</td><td>age 25.23, 11 Jul 2019</td><td>age 24.87, 1 Mar 2019</td></tr>
+          <tr><th scope="row">Neptune conjunction Midheaven</th><td>33.50°</td><td>age 33.99, 12 Apr 2028</td><td>age 33.50, 17 Oct 2027</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>The key alone moves a date by months, and by more as the arc grows: by age 34 the two keys are almost six months apart.</p>
+
+    <figure class="guide-fig">
+      <div class="win"><img src="/img/light/t-directions.webp" width="1920" height="1200" alt="The 3suns Directions list for the fictional Lena Hart: dates, ages and arcs, with Neptune conjunction Midheaven on 12 April 2028 at age 34.0 and an arc of 33°30′, and the method and key on the right" loading="lazy"></div>
+      <figcaption>Lena's directions in 3suns: Neptune conjunction Midheaven, 12 April 2028, age 34.0, arc 33°30′, the same as the hand calculation.</figcaption>
+    </figure>
+
+    <h2 id="methods">Why programs disagree</h2>
+    <p>The directions to the angles came out the same in every method. The one to the Sun does not:</p>
+
+    <div class="guide-table guide-table--plain" role="region" aria-label="Venus conjunction Sun in three methods, Naibod key" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Method</th><th scope="col">Arc</th><th scope="col">Date</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Placidus semi-arc</th><td>17.18°</td><td>21 Sep 2011</td></tr>
+          <tr><th scope="row">Placidus under the pole</th><td>17.22°</td><td>5 Oct 2011</td></tr>
+          <tr><th scope="row">Regiomontanus</th><td>15.94°</td><td>17 Jun 2010</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Add the latitude rule for promissors and significators, direct or converse, and the key, and the same pair of planets can land on dates more than a year apart. That is why astrologers test a method and key against past events before they trust its dates, and why a program should show which conventions it used.</p>
+
+    <h2 id="converse">Converse directions and aspects</h2>
+    <p>A <b>converse</b> direction turns the sky backwards, as if before birth. Points that have just risen go back down to the Ascendant, and points west of the meridian come back to it. Lena's Saturn, at 8°58′ Pisces, rose shortly before she was born. Turned back 4.47°, its degree returns to the Ascendant: a converse direction at about age four and a half, in October 1998.</p>
+    <p><b>Aspects</b> are directed the same way, with the degree where the aspect falls as the promissor. Venus at 18°54′ Taurus casts a sextile to 18°54′ Pisces. That degree lies just below Lena's Ascendant at 16°11′ Pisces and rises after 1.65° of turning, so Venus sextile the Ascendant comes at about 20 months, in December 1995.</p>
+
+    <h2 id="questions">Questions</h2>
+    <div class="faq-list guide-faq">
+      <details open><summary>What is the RAMC?</summary><p>The right ascension of the Midheaven: the degree of the equator on the meridian at birth. It is the local sidereal time turned into degrees, 15° for each hour, and every direction is measured from it.</p></details>
+      <details><summary>Which key should I use?</summary><p>Astrologers disagree. Naibod is the most used today, Ptolemy's degree for a year is the oldest, and the true solar arc follows the Sun's real motion after birth. Test each against past events in charts you know well, and keep the one that times them best.</p></details>
+      <details><summary>Do I need the planets' latitude?</summary><p>Not for directions in zodiaco by the simplest rule, which takes each promissor's zodiac degree without latitude, as this page does. Taking the planet's own latitude, or Bianchini's rule for aspects, moves some dates, most for the Moon, by months.</p></details>
+      <details><summary>Why does a direction to the Ascendant depend on the birthplace?</summary><p>Because the ascensional difference uses the latitude. The farther from the equator, the more the oblique ascension differs from the right ascension, and inside the polar circles some points never rise at all.</p></details>
+      <details><summary>Can I check a hand calculation in 3suns?</summary><p>Yes. The Speculum tab on the Directions screen gives each point's right ascension, declination, semi-arcs, oblique ascension and pole, and the list gives every arc to the minute, with the method and key you chose.</p></details>
+    </div>
+
+    <h2 id="more">Keep learning</h2>
+    <ul class="learn-cards learn-cards--related">
+      <li><a href="/primary-directions"><b>Primary directions</b><span>One of the oldest predictive techniques: the sky turned after birth, about a degree for a year.</span></a></li>
+      <li><a href="/solar-arc-directions"><b>Solar arc directions</b><span>Every point of the chart moved by the Sun's progressed arc, about a degree a year.</span></a></li>
+      <li><a href="/secondary-progressions"><b>Secondary progressions</b><span>A day after birth for each year of life: the slow, inner unfolding of the chart.</span></a></li>
+      <li><a href="/chart-rectification"><b>Rectification</b><span>Finding an uncertain birth time from the events of a life, by checking the angles against the dates.</span></a></li>
+    </ul>
+    <p class="learn-all"><a href="/learn">All techniques</a></p>
+
+  </div>
+</section>
+</main>
+
+<!-- DOWNLOAD and footer: the page ends at night -->
+<div class="band band--end">
+  <div class="wrap">
+    <section class="closing-row" id="download">
+      <div class="closing-copy">
+        <p class="eyebrow"><span class="dot sun-coral" aria-hidden="true"></span>Download</p>
+        <h2>Try it <em>in 3suns</em></h2>
+        <p>For Mac and Windows. No account needed, and your charts stay on your computer.</p>
+        <div class="dl-pair">
+          <a class="btn btn-lg btn-gold dl-mac" data-dl="macArm" href="/download"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span>Download for Mac <small>(Apple Silicon)</small></span></a>
+          <a class="btn btn-lg btn-ghost dl-win" data-dl="windows" href="/download"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span>Windows</span></a>
+        </div>
+        <p class="more"><a href="/download">Intel Macs, system requirements, questions and the full feature list</a></p>
+      </div>
+      <div class="suns3" aria-hidden="true"><span class="sun sun-gold"></span><span class="sun sun-coral drift"></span><span class="sun sun-lilac drift slow"></span></div>
+    </section>
+    <footer class="foot">
+      <div class="foot-brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="37" r="14" fill="url(#bm1)"/><circle cx="43" cy="23" r="9.5" fill="url(#bm2)"/><circle cx="44" cy="47" r="7" fill="url(#bm3)"/></svg>
+        <span>3suns is published by Karia LLC.</span>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/download">Download</a></li>
+        <li><a href="/learn">Learn astrology</a></li>
+        <li><a href="/solar-fire">Solar Fire charts</a></li>
+        <li><a href="/primary-directions">Primary directions</a></li>
+        <li><a href="/mac">3suns for Mac</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+        <li class="needs-contact" hidden><a data-contact href="#"></a></li>
+      </ul>
+      <p class="foot-fine">Planet positions in the app: Swiss Ephemeris. The live wheel on the home page: Astronomy Engine (MIT licence), computed in your browser. Charts shown on this site belong to fictional people.</p>
+    </footer>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="/js/config.js?r=2"></script>
+<script src="/js/analytics.js"></script>
+<script src="/js/site.js"></script>
+</body>
+</html>

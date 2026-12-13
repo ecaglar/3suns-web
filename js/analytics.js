@@ -101,6 +101,7 @@
     if (a.closest("#install")) return "hero";
     if (a.closest(".closing-row")) return "closing";
     if (a.closest(".dl-top, .dl-card")) return "download_page";
+    if (a.closest(".try-box")) return "guide_box";
     var sec = a.closest("section[id]");
     return sec ? sec.id : "other";
   }
