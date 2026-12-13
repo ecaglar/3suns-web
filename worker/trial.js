@@ -10,10 +10,11 @@
 // carry the fingerprint in their metadata. A licence key bought or given later is simply entered in the app and takes
 // over from the trial at any time; it belongs to another policy, so the trial does not get in its way.
 //
-// Settings (Cloudflare dashboard > Workers & Pages > 3suns-web > Settings > Variables and Secrets):
-//   KEYGEN_ACCOUNT        the Keygen account id (text)
-//   KEYGEN_TRIAL_POLICY   the id of the trial policy (text)
-//   KEYGEN_TOKEN          a Keygen product token for 3suns (secret)
+// Settings:
+//   KEYGEN_ACCOUNT        the Keygen account id (vars in wrangler.jsonc)
+//   KEYGEN_TRIAL_POLICY   the id of the trial policy (vars in wrangler.jsonc)
+//   KEYGEN_TOKEN          a Keygen product token for 3suns (secret: Cloudflare dashboard > Workers & Pages >
+//                         3suns-web > Settings > Variables and Secrets)
 // Without them the endpoint answers 503 and the app offers only Buy and Enter a key.
 // Optional: a rate limiting binding named TRIAL_LIMIT (see README) caps new trials per IP address.
 

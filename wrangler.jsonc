@@ -6,6 +6,14 @@
   "compatibility_date": "2026-11-01",
   "main": "worker/index.js",
   "observability": { "enabled": true },
+  // Settings for worker/trial.js. They live here, not in the dashboard: a deploy replaces dashboard
+  // variables with this list. KEYGEN_TRIAL_POLICY is the id of the "Trial 14 days" policy; while it is
+  // empty /api/trial answers 503 and the app says trials are not open yet. KEYGEN_TOKEN is a secret
+  // (Settings > Variables and Secrets > Add > Secret); secrets survive deploys.
+  "vars": {
+    "KEYGEN_ACCOUNT": "1b9f0284-f42e-4e50-9f8a-457201980601",
+    "KEYGEN_TRIAL_POLICY": ""
+  },
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
