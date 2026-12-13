@@ -25,7 +25,11 @@
   $$("[data-version]").forEach(function (e) { if (CFG.version) e.textContent = CFG.version; });
   $$("[data-size]").forEach(function (e) { var v = CFG.sizes && CFG.sizes[e.getAttribute("data-size")]; if (v) e.textContent = v; });
   if (CFG.contactEmail) {
-    $$("[data-contact]").forEach(function (a) { a.textContent = CFG.contactEmail; a.href = "mailto:" + CFG.contactEmail; });
+    $$("[data-contact]").forEach(function (a) {
+      var subject = a.getAttribute("data-subject"); // the trial-key links fill in the subject line
+      a.textContent = CFG.contactEmail;
+      a.href = "mailto:" + CFG.contactEmail + (subject ? "?subject=" + encodeURIComponent(subject) : "");
+    });
     $$(".needs-contact").forEach(function (e) { e.hidden = false; });
   }
 

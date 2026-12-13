@@ -205,6 +205,7 @@ p { margin: 0; text-wrap: pretty; }
 .inst.is-you:hover { background: var(--night-3); }
 .inst-note { max-width: 31rem; font-size: 0.875rem; line-height: 1.5; color: var(--paper-ink-2); }
 .inst-note b { color: var(--paper-ink); font-weight: 600; }
+/* the licence-key line under the hero buttons: how to get a trial key by email */
 @media (max-width: 480px) {
   .inst, .inst-split { height: 52px; }
   .inst { padding: 0 22px 0 18px; }
