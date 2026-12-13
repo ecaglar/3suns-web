@@ -13,7 +13,7 @@ A static site (plain HTML, CSS and JavaScript, no build step), hosted as a Cloud
 assets (Workers Builds runs `npx wrangler deploy`): every push to `main` goes live at https://3suns.app within
 a minute or two. Internal links use the site's clean addresses (`/`, `/download`). `wrangler.jsonc` serves the
 repository root as the site, `.assetsignore` keeps the maintenance files out of it, and `worker/index.js` only
-answers `/ingest/*` (the analytics proxy below). Do not add a `functions/` folder: the Workers build stops on
+answers `/ingest/*` (the analytics proxy below) and `/api/*` (the app's 14-day trial, `worker/trial.js`). Do not add a `functions/` folder: the Workers build stops on
 it.
 
 The look is "Daylight", lightened in December 2026: every page is set in the app's Paper palette, the former
@@ -37,7 +37,10 @@ which overrides the older tokens and band rules above it. There are two main pag
 | `js/site.js` | both pages: version, sizes and links from `config.js`, OS detection for the install buttons, the Mac menu, the Night/Paper switch, the kinds of chart, the feature tour, the report fan, reveals |
 | `js/analytics.js` | PostHog visitor analytics for both pages and the 404 page (see "Analytics" below) |
 | `wrangler.jsonc`, `.assetsignore` | how Cloudflare deploys the site, and the files it leaves out |
-| `worker/index.js` | the Worker script: passes `/ingest/*` on to PostHog; everything else is a static file |
+| `worker/index.js` | the Worker script: passes `/ingest/*` on to PostHog, sends `/api/trial` to `worker/trial.js`; everything else is a static file |
+| `worker/trial.js` | `POST /api/trial`: the app's 14-day trial, one per computer. Makes a Keygen licence under the trial policy, ties it to the computer's fingerprint and returns the key; the same computer always gets the same key back. Needs `KEYGEN_ACCOUNT` and `KEYGEN_TRIAL_POLICY` under `vars` in `wrangler.jsonc` (not in the dashboard: a deploy replaces dashboard variables) and the secret `KEYGEN_TOKEN` (a Keygen product token) in Cloudflare > Workers & Pages > 3suns-web > Settings > Variables and Secrets; without them it answers 503. Optional: a rate limiting binding `TRIAL_LIMIT` in `wrangler.jsonc` caps new trials per IP address. Tests: `node --test worker/trial.test.mjs` |
+| `buy.html` | the Buy page (3suns.app/buy), where the app's Buy and Renew buttons lead: the licence, the trial, the money-back; the checkout goes here once the shop is open |
+| `terms.html`, `refund.html` | the terms of sale and licence (3suns.app/terms) and the refund policy (3suns.app/refund), linked in the footers next to Privacy. Paddle's domain review needs both, with Karia LLC and Paddle as Merchant of Record named |
 | `solar-fire.html`, `primary-directions.html`, `mac.html` | guide pages for searches astrologers make (3suns.app/solar-fire, 3suns.app/primary-directions, 3suns.app/mac): plain text, screens and questions, in the legal column style; their FAQPage data is built from the questions on the page, so keep both in step. Linked from every footer, the home page and the download FAQ |
 | `learn.html` and one page per technique (`transits.html`, `profections.html` and so on) | the learning pages (3suns.app/learn): what each technique is, why astrologers use it, how to read it, then how 3suns does it, with a screen from the app in `img/guides/` (Paper theme). Built by `build_learn.py` (kept outside the repo, in the project files under website/learn-pages), which also rewrites their entries in `sitemap.xml` and the Learn section of `llms.txt`; edit the content there and rebuild rather than editing the HTML. Linked from the nav (Learn) and every footer (Learn astrology) |
 | `img/g-*.webp` | the screens of the guide pages (the Solar Fire import, fictional charts) |

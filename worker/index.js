@@ -1,6 +1,9 @@
 // The site is a Cloudflare Worker with static assets: the files of this repository are served as they are,
-// and only /ingest/* reaches this script (see run_worker_first in wrangler.jsonc). It passes PostHog requests
-// on, so blockers that stop posthog.com do not hide visitors.
+// and only /ingest/* and /api/* reach this script (see run_worker_first in wrangler.jsonc). /ingest passes
+// PostHog requests on, so blockers that stop posthog.com do not hide visitors; /api/trial starts the app's
+// 14-day trial (worker/trial.js).
+import { trial } from "./trial.js";
+
 const API_HOST = "us.i.posthog.com";
 const ASSET_HOST = "us-assets.i.posthog.com";
 
@@ -24,6 +27,10 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/ingest" || url.pathname.startsWith("/ingest/")) return ingest(request, url);
+    if (url.pathname === "/api/trial") return trial(request, env);
+    if (url.pathname.startsWith("/api/")) {
+      return new Response(JSON.stringify({ error: "Not found." }), { status: 404, headers: { "Content-Type": "application/json" } });
+    }
     return env.ASSETS.fetch(request);
   }
 };
