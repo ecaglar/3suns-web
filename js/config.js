@@ -5,20 +5,20 @@
   button still shows, but a click explains that the file is not online yet.
 
   The installers live in the Releases of the public repository ecaglar/3suns-web:
-    macArm:   "https://github.com/ecaglar/3suns-web/releases/download/v0.6.2/3suns_0.6.2_aarch64.dmg",
-    macIntel: "https://github.com/ecaglar/3suns-web/releases/download/v0.6.2/3suns_0.6.2_x64.dmg",
-    windows:  "https://github.com/ecaglar/3suns-web/releases/download/v0.6.2/3suns_0.6.2_x64-setup.exe",
+    macArm:   "https://github.com/ecaglar/3suns-web/releases/download/v0.6.3/3suns_0.6.3_aarch64.dmg",
+    macIntel: "https://github.com/ecaglar/3suns-web/releases/download/v0.6.3/3suns_0.6.3_x64.dmg",
+    windows:  "https://github.com/ecaglar/3suns-web/releases/download/v0.6.3/3suns_0.6.3_x64-setup.exe",
 */
 window.THREESUNS = {
-  version: "0.6.2",
+  version: "0.6.3",
   downloads: {
-    macArm: "https://github.com/ecaglar/3suns-web/releases/download/v0.6.2/3suns_0.6.2_aarch64.dmg",
-    macIntel: "https://github.com/ecaglar/3suns-web/releases/download/v0.6.2/3suns_0.6.2_x64.dmg",
-    windows: "https://github.com/ecaglar/3suns-web/releases/download/v0.6.2/3suns_0.6.2_x64-setup.exe"
+    macArm: "https://github.com/ecaglar/3suns-web/releases/download/v0.6.3/3suns_0.6.3_aarch64.dmg",
+    macIntel: "https://github.com/ecaglar/3suns-web/releases/download/v0.6.3/3suns_0.6.3_x64.dmg",
+    windows: "https://github.com/ecaglar/3suns-web/releases/download/v0.6.3/3suns_0.6.3_x64-setup.exe"
   },
   sizes: {
-    macArm: "92 MB",
-    macIntel: "94 MB",
+    macArm: "93 MB",
+    macIntel: "95 MB",
     windows: "63 MB"
   },
   // Optional contact address, shown in the footer when filled in, e.g. "hello@3suns.app".
