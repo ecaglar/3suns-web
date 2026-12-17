@@ -57,7 +57,9 @@ which overrides the older tokens and band rules above it. There are two main pag
 | `img/l-*.webp`, `img/w-*.webp`, `img/t-*.webp`, `img/d-*.webp` | the Night-theme pictures of the earlier Daylight look; no page uses them now except `w-mono` (the black-and-white wheel) |
 | `img/s-*.webp` | small screens of the previous design's moving wall; not used by the Daylight pages |
 | `img/r-*.webp` | report pages (three per report, for the fan in the Reports section) |
-| `img/og-daylight.jpg` | the link preview image (1200 × 630), rendered from the hero |
+| `img/og/*.jpg` | the link preview pictures (1200 × 630, Paper look): `3suns.jpg` for the home, download and privacy pages, and one per guide (`<slug>.jpg`), made by `og_cards.js` next to the learning-page generator |
+| `img/og-daylight.jpg` | the link preview of the earlier Night look; no page uses it now |
+| `img/logo-512.png` | the three suns on a clear background, the logo in the home page's structured data |
 
 Every image is a capture of the real 3suns app. All charts belong to fictional people.
 
@@ -81,7 +83,7 @@ Browsers check `css/` and `js/` for a newer copy on every visit (`_headers`), so
   so the newest release must always carry that file.
 - No source code anywhere: not on the page and not in the releases (Emre, 2026-11-13).
 - The site lives at https://3suns.app. Link previews (Slack, WhatsApp, X) use the full address
-  `https://3suns.app/img/og-daylight.jpg`, and the page names https://3suns.app/ as its canonical address.
+  `https://3suns.app/img/og/3suns.jpg` (each guide its own `img/og/<slug>.jpg`), and the page names https://3suns.app/ as its canonical address.
   If the address ever changes, update `og:url`, `og:image` and the canonical link in `index.html` and in
   `download.html` (which names https://3suns.app/download).
 

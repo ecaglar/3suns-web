@@ -1,4 +1,10 @@
 /* 3suns website */
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-500-italic.woff2") format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/inter-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/inter-500-normal.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/inter-600-normal.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 
 /* Layout: daylight, lightened (2026-12-11). Every page is set in the app's Paper palette and shows the app in
    its Paper theme. The rules below were written for a paper page with night bands; the "LIGHTER" block at the
@@ -180,7 +186,7 @@ p { margin: 0; text-wrap: pretty; }
 .inst-main, .inst-more { display: inline-flex; align-items: center; justify-content: center; margin: 0; border: 0; background: none; color: inherit; font: 600 1rem/1 var(--text); text-decoration: none; cursor: pointer; transition: background-color 0.2s ease; }
 .inst-main:hover { color: inherit; }
 .inst-main { gap: 10px; padding: 0 14px 0 22px; border-radius: 999px 0 0 999px; white-space: nowrap; }
-.inst-main small { font-size: 1em; font-weight: 400; opacity: 0.8; }
+.inst-main small { font-size: 1em; font-weight: 400; opacity: 0.88; } /* 0.88 keeps it above 4.5:1 on the brown button */
 .inst-more { position: relative; width: 46px; padding: 0 4px 0 0; border-radius: 0 999px 999px 0; }
 .inst-more::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 1px; background: currentColor; opacity: 0.28; }
 .inst-more svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.25s ease; }
