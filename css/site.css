@@ -809,3 +809,44 @@ h2 em, h3 em { color: var(--paper-ink-2); }
 .try-copy .dl-pair { margin-top: 4px; gap: 10px; }
 .legal .try-copy .try-more { font-size: 0.875rem; }
 @media (max-width: 640px) { .try-box { grid-template-columns: 1fr; } }
+
+/* =====================================================================================================
+   REFERENCE PAGES (2026-12-19): yearly sky calendars, the fixed stars and the dignities sign by sign.
+   Built by website/reference-pages/build_reference.py in the project files. Data tables, small SVG charts drawn
+   from the app's numbers, links to the other years or signs, and the switch between UTC and the reader's time zone.
+   ===================================================================================================== */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.ref .ref-table table { font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+.ref .ref-table th, .ref .ref-table td { padding: 10px 12px; }
+.ref .ref-table td small, .ref .ref-table th small { color: var(--paper-ink-3); font-size: 0.8125rem; }
+.ref .ref-table a { color: var(--paper-accent); text-decoration-color: rgba(138, 90, 29, 0.35); }
+.ref .ref-table--times td, .ref .ref-table--times th { white-space: nowrap; }
+.ref .ref-table--month td:nth-child(2) { white-space: normal; }
+.ref .ref-table--degrees td, .ref .ref-table--degrees th { padding: 7px 10px; white-space: nowrap; }
+.ref .ref-table--narrow { max-width: 26rem; }
+.ref .ref-table--stars td:last-child { white-space: normal; min-width: 9rem; }
+.ref .ref-table--stars td:nth-child(2) { color: var(--paper-ink); font-weight: 600; }
+.legal .ref-note { margin: 8px 0 0; font-size: 0.875rem; color: var(--paper-ink-3); line-height: 1.55; }
+.ref-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 18px; }
+.ref-pills a { padding: 6px 14px; border: 1px solid var(--paper-line-2); border-radius: 999px; font-size: 0.9375rem; color: var(--paper-ink-2); text-decoration: none; background: var(--paper-hi); }
+.ref-pills a:hover, .ref-pills a:focus-visible { border-color: var(--paper-accent); color: var(--paper-ink); }
+.ref-pills a[aria-current="page"] { background: var(--paper-accent); border-color: var(--paper-accent); color: #fff; }
+.ref-facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); margin: 20px 0 8px; border: 1px solid var(--paper-line); border-radius: var(--radius); overflow: hidden; background: var(--paper-hi); }
+.ref-facts div { padding: 12px 16px; border-right: 1px solid var(--paper-line); border-bottom: 1px solid var(--paper-line); margin: 0 -1px -1px 0; }
+.ref-facts dt { font-size: 0.8125rem; color: var(--paper-ink-3); }
+.ref-facts dd { margin: 2px 0 0; color: var(--paper-ink); font-size: 0.9875rem; line-height: 1.45; }
+.ref-fig { margin-top: 24px; }
+.ref-chart { display: block; width: 100%; height: auto; border: 1px solid var(--paper-line); border-radius: var(--radius); background: var(--paper-hi); font-family: var(--text); }
+.ref-wheel { max-width: 440px; margin: 0 auto; border: 0; background: transparent; }
+.ref-chart .ax { font-size: 11px; fill: var(--paper-ink-3); }
+.ref-chart .lab { font-size: 12px; fill: var(--paper-ink); font-weight: 500; }
+.ref-chart .lab2 { font-size: 11px; fill: var(--paper-ink-2); }
+.ref-chart .seg { font-size: 11px; fill: var(--paper-ink); }
+.ref-chart .mk { cursor: default; }
+.ref-chart .mk:hover rect, .ref-chart .mk:hover circle { filter: brightness(0.92); }
+.tz-switch { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 22px 0 4px; font-size: 0.875rem; color: var(--paper-ink-2); }
+.tz-switch .tz-lab { margin-right: 2px; }
+.tz-switch button { font: inherit; padding: 5px 12px; border: 1px solid var(--paper-line-2); border-radius: 999px; background: var(--paper-hi); color: var(--paper-ink-2); cursor: pointer; }
+.tz-switch button[aria-pressed="true"] { background: var(--paper-accent); border-color: var(--paper-accent); color: #fff; }
+.tz-switch .tz-now { color: var(--paper-ink-3); }
+.legal h3 + p { margin-top: 0; }
