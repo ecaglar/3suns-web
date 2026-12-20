@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://3suns.app/learn</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://3suns.app/birth-chart</loc>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://3suns.app/lunar-nodes</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://3suns.app/asteroids</loc>
@@ -116,7 +116,7 @@
   </url>
   <url>
     <loc>https://3suns.app/essential-dignities</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://3suns.app/img/guides/dignity-chart.webp</image:loc></image:image>
     <image:image><image:loc>https://3suns.app/img/guides/dignity-terms.webp</image:loc></image:image>
   </url>
@@ -127,12 +127,12 @@
   </url>
   <url>
     <loc>https://3suns.app/mutual-reception</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://3suns.app/img/guides/receptions.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://3suns.app/almuten</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://3suns.app/img/guides/almutens.webp</image:loc></image:image>
   </url>
   <url>
@@ -147,13 +147,13 @@
   </url>
   <url>
     <loc>https://3suns.app/fixed-stars</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://3suns.app/img/guides/stars.webp</image:loc></image:image>
     <image:image><image:loc>https://3suns.app/img/guides/parans.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://3suns.app/transits</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <image:image><image:loc>https://3suns.app/img/guides/transits.webp</image:loc></image:image>
     <image:image><image:loc>https://3suns.app/img/guides/transits-timeline.webp</image:loc></image:image>
   </url>
@@ -184,12 +184,12 @@
   </url>
   <url>
     <loc>https://3suns.app/eclipses</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://3suns.app/img/guides/eclipses.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://3suns.app/retrograde-planets</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://3suns.app/img/guides/stations.webp</image:loc></image:image>
   </url>
   <url>
@@ -204,7 +204,7 @@
   </url>
   <url>
     <loc>https://3suns.app/electional-astrology</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://3suns.app/img/guides/electional.webp</image:loc></image:image>
   </url>
   <url>
@@ -298,5 +298,361 @@
   <url>
     <loc>https://3suns.app/astrology-software</loc>
     <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/astrology-calendar</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/astrology-calendar-2026</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/retrograde-planets-2026</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/eclipses-2026</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/planet-ingresses-2026</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/new-and-full-moons-2026</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/astrology-calendar-2027</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/retrograde-planets-2027</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/eclipses-2027</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/planet-ingresses-2027</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/new-and-full-moons-2027</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/astrology-calendar-2028</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/retrograde-planets-2028</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/eclipses-2028</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/planet-ingresses-2028</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/new-and-full-moons-2028</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/astrology-calendar-2029</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/retrograde-planets-2029</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/eclipses-2029</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/planet-ingresses-2029</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/new-and-full-moons-2029</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/astrology-calendar-2030</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/retrograde-planets-2030</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/eclipses-2030</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/planet-ingresses-2030</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/new-and-full-moons-2030</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-star-positions</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/alpheratz</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/mirach</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/hamal</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/menkar</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/algol</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/alcyone</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/aldebaran</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/rigel</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/bellatrix</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/capella</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/alnilam</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/polaris</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/betelgeuse</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/sirius</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/canopus</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/castor</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/pollux</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/procyon</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/dubhe</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/alphard</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/regulus</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/zosma</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/denebola</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/vindemiatrix</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/algorab</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/spica</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/arcturus</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/acrux</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/alphecca</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/zuben-elgenubi</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/zuben-eschamali</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/agena</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/toliman</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/antares</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/ras-algethi</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/rasalhague</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/aculeus</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/acumen</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/facies</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/vega</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/altair</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/sadalsuud</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/deneb-algedi</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/sadalmelik</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/fomalhaut</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/deneb-adige</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/achernar</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/markab</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/fixed-stars/scheat</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/table-of-essential-dignities</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/aries</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/taurus</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/gemini</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/cancer</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/leo</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/virgo</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/libra</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/scorpio</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/sagittarius</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/capricorn</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/aquarius</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://3suns.app/essential-dignities/pisces</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>

@@ -11,6 +11,10 @@
 - [3suns for Mac](https://3suns.app/mac): native builds for Apple Silicon and Intel, macOS 11 or later, notarized by Apple, which version to choose, offline use and updates
 - [Privacy policy](https://3suns.app/privacy): charts stay on the user's computer; the app only goes online for its licence key and updates; the website counts visits without cookies
 
+
+
+
+
 ## Learn
 
 Plain guides to astrology techniques: what each one is, why astrologers use it and how to read it, then how it works in 3suns.
@@ -68,6 +72,102 @@ Plain guides to astrology techniques: what each one is, why astrologers use it a
 - [Divisional charts](https://3suns.app/divisional-charts): The navamsa and the other vargas: sixteen charts made by dividing each sign, each for one area of life.
 - [Vimshottari dasha](https://3suns.app/vimshottari-dasha): The 120-year cycle of planetary periods that times a Vedic chart: mahadashas and antardashas.
 - [Choosing astrology software](https://3suns.app/astrology-software): What to check before you choose a program: accuracy, the techniques you use, your charts, and running it on a Mac.
+
+## Reference
+
+Reference tables calculated with the 3suns engine: yearly sky calendars (times in UTC, tropical geocentric positions), the 49 fixed stars of the app, and the essential dignities sign by sign.
+
+- [Astrology calendar](https://3suns.app/astrology-calendar): Retrogrades, eclipses, ingresses and lunations for every year from 2026 to 2030.
+- [Astrology calendar 2026](https://3suns.app/astrology-calendar-2026): Every eclipse, station, ingress and lunation of 2026, month by month.
+- [Retrograde planets 2026](https://3suns.app/retrograde-planets-2026): Every retrograde of 2026 with exact times, degrees and shadow periods.
+- [Eclipses 2026](https://3suns.app/eclipses-2026): The four eclipses of 2026 with times, degrees and Saros series.
+- [Planet ingresses 2026](https://3suns.app/planet-ingresses-2026): Every sign change of 2026, with the exact time.
+- [New and full Moons 2026](https://3suns.app/new-and-full-moons-2026): Every new and full Moon of 2026 with its time and degree.
+- [Astrology calendar 2027](https://3suns.app/astrology-calendar-2027): Every eclipse, station, ingress and lunation of 2027, month by month.
+- [Retrograde planets 2027](https://3suns.app/retrograde-planets-2027): Every retrograde of 2027 with exact times, degrees and shadow periods.
+- [Eclipses 2027](https://3suns.app/eclipses-2027): The five eclipses of 2027 with times, degrees and Saros series.
+- [Planet ingresses 2027](https://3suns.app/planet-ingresses-2027): Every sign change of 2027, with the exact time.
+- [New and full Moons 2027](https://3suns.app/new-and-full-moons-2027): Every new and full Moon of 2027 with its time and degree.
+- [Astrology calendar 2028](https://3suns.app/astrology-calendar-2028): Every eclipse, station, ingress and lunation of 2028, month by month.
+- [Retrograde planets 2028](https://3suns.app/retrograde-planets-2028): Every retrograde of 2028 with exact times, degrees and shadow periods.
+- [Eclipses 2028](https://3suns.app/eclipses-2028): The five eclipses of 2028 with times, degrees and Saros series.
+- [Planet ingresses 2028](https://3suns.app/planet-ingresses-2028): Every sign change of 2028, with the exact time.
+- [New and full Moons 2028](https://3suns.app/new-and-full-moons-2028): Every new and full Moon of 2028 with its time and degree.
+- [Astrology calendar 2029](https://3suns.app/astrology-calendar-2029): Every eclipse, station, ingress and lunation of 2029, month by month.
+- [Retrograde planets 2029](https://3suns.app/retrograde-planets-2029): Every retrograde of 2029 with exact times, degrees and shadow periods.
+- [Eclipses 2029](https://3suns.app/eclipses-2029): The six eclipses of 2029 with times, degrees and Saros series.
+- [Planet ingresses 2029](https://3suns.app/planet-ingresses-2029): Every sign change of 2029, with the exact time.
+- [New and full Moons 2029](https://3suns.app/new-and-full-moons-2029): Every new and full Moon of 2029 with its time and degree.
+- [Astrology calendar 2030](https://3suns.app/astrology-calendar-2030): Every eclipse, station, ingress and lunation of 2030, month by month.
+- [Retrograde planets 2030](https://3suns.app/retrograde-planets-2030): Every retrograde of 2030 with exact times, degrees and shadow periods.
+- [Eclipses 2030](https://3suns.app/eclipses-2030): The four eclipses of 2030 with times, degrees and Saros series.
+- [Planet ingresses 2030](https://3suns.app/planet-ingresses-2030): Every sign change of 2030, with the exact time.
+- [New and full Moons 2030](https://3suns.app/new-and-full-moons-2030): Every new and full Moon of 2030 with its time and degree.
+
+- [Fixed star positions 2027](https://3suns.app/fixed-star-positions): All 49 fixed stars by zodiac degree, with their nature and meaning.
+- [Alpheratz, the head of Andromeda](https://3suns.app/fixed-stars/alpheratz): Alpheratz at 14°41′ Aries: position, nature and meaning in astrology.
+- [Mirach, the girdle of Andromeda](https://3suns.app/fixed-stars/mirach): Mirach at 0°47′ Taurus: position, nature and meaning in astrology.
+- [Hamal, the head of the Ram](https://3suns.app/fixed-stars/hamal): Hamal at 8°02′ Taurus: position, nature and meaning in astrology.
+- [Menkar, the jaw of the Whale](https://3suns.app/fixed-stars/menkar): Menkar at 14°42′ Taurus: position, nature and meaning in astrology.
+- [Algol, the head of Medusa](https://3suns.app/fixed-stars/algol): Algol at 26°33′ Taurus: position, nature and meaning in astrology.
+- [Alcyone, the brightest of the Pleiades](https://3suns.app/fixed-stars/alcyone): Alcyone at 0°22′ Gemini: position, nature and meaning in astrology.
+- [Aldebaran, the eye of the Bull](https://3suns.app/fixed-stars/aldebaran): Aldebaran at 10°10′ Gemini: position, nature and meaning in astrology.
+- [Rigel, the left foot of Orion](https://3suns.app/fixed-stars/rigel): Rigel at 17°12′ Gemini: position, nature and meaning in astrology.
+- [Bellatrix, the left shoulder of Orion](https://3suns.app/fixed-stars/bellatrix): Bellatrix at 21°19′ Gemini: position, nature and meaning in astrology.
+- [Capella, the she-goat on the Charioteer's shoulder](https://3suns.app/fixed-stars/capella): Capella at 22°14′ Gemini: position, nature and meaning in astrology.
+- [Alnilam, the middle star of Orion's belt](https://3suns.app/fixed-stars/alnilam): Alnilam at 23°51′ Gemini: position, nature and meaning in astrology.
+- [Polaris, the tail of the Little Bear](https://3suns.app/fixed-stars/polaris): Polaris at 28°57′ Gemini: position, nature and meaning in astrology.
+- [Betelgeuse, the right shoulder of Orion](https://3suns.app/fixed-stars/betelgeuse): Betelgeuse at 29°08′ Gemini: position, nature and meaning in astrology.
+- [Sirius, the mouth of the Great Dog](https://3suns.app/fixed-stars/sirius): Sirius at 14°27′ Cancer: position, nature and meaning in astrology.
+- [Canopus, the keel of the ship Argo](https://3suns.app/fixed-stars/canopus): Canopus at 15°21′ Cancer: position, nature and meaning in astrology.
+- [Castor, the head of the northern Twin](https://3suns.app/fixed-stars/castor): Castor at 20°37′ Cancer: position, nature and meaning in astrology.
+- [Pollux, the head of the southern Twin](https://3suns.app/fixed-stars/pollux): Pollux at 23°35′ Cancer: position, nature and meaning in astrology.
+- [Procyon, the Lesser Dog](https://3suns.app/fixed-stars/procyon): Procyon at 26°10′ Cancer: position, nature and meaning in astrology.
+- [Dubhe, the back of the Great Bear](https://3suns.app/fixed-stars/dubhe): Dubhe at 15°35′ Leo: position, nature and meaning in astrology.
+- [Alphard, the heart of the Hydra](https://3suns.app/fixed-stars/alphard): Alphard at 27°39′ Leo: position, nature and meaning in astrology.
+- [Regulus, the heart of the Lion](https://3suns.app/fixed-stars/regulus): Regulus at 0°12′ Virgo: position, nature and meaning in astrology.
+- [Zosma, the back of the Lion](https://3suns.app/fixed-stars/zosma): Zosma at 11°42′ Virgo: position, nature and meaning in astrology.
+- [Denebola, the tail of the Lion](https://3suns.app/fixed-stars/denebola): Denebola at 21°59′ Virgo: position, nature and meaning in astrology.
+- [Vindemiatrix, the grape gatherer](https://3suns.app/fixed-stars/vindemiatrix): Vindemiatrix at 10°19′ Libra: position, nature and meaning in astrology.
+- [Algorab, the right wing of the Crow](https://3suns.app/fixed-stars/algorab): Algorab at 13°49′ Libra: position, nature and meaning in astrology.
+- [Spica, the ear of wheat in the Maiden's hand](https://3suns.app/fixed-stars/spica): Spica at 24°13′ Libra: position, nature and meaning in astrology.
+- [Arcturus, the knee of the Herdsman](https://3suns.app/fixed-stars/arcturus): Arcturus at 24°36′ Libra: position, nature and meaning in astrology.
+- [Acrux, the foot of the Southern Cross](https://3suns.app/fixed-stars/acrux): Acrux at 12°14′ Scorpio: position, nature and meaning in astrology.
+- [Alphecca, the brightest stone of the Northern Crown](https://3suns.app/fixed-stars/alphecca): Alphecca at 12°40′ Scorpio: position, nature and meaning in astrology.
+- [Zuben Elgenubi, the southern claw of the Scorpion](https://3suns.app/fixed-stars/zuben-elgenubi): Zuben Elgenubi at 15°27′ Scorpio: position, nature and meaning in astrology.
+- [Zuben Eschamali, the northern claw of the Scorpion](https://3suns.app/fixed-stars/zuben-eschamali): Zuben Eschamali at 19°44′ Scorpio: position, nature and meaning in astrology.
+- [Agena, the foreleg of the Centaur](https://3suns.app/fixed-stars/agena): Agena at 24°09′ Scorpio: position, nature and meaning in astrology.
+- [Toliman, the hoof of the Centaur](https://3suns.app/fixed-stars/toliman): Toliman at 29°48′ Scorpio: position, nature and meaning in astrology.
+- [Antares, the heart of the Scorpion](https://3suns.app/fixed-stars/antares): Antares at 10°08′ Sagittarius: position, nature and meaning in astrology.
+- [Ras Algethi, the head of the Kneeling One](https://3suns.app/fixed-stars/ras-algethi): Ras Algethi at 16°31′ Sagittarius: position, nature and meaning in astrology.
+- [Rasalhague, the head of the Serpent-bearer](https://3suns.app/fixed-stars/rasalhague): Rasalhague at 22°49′ Sagittarius: position, nature and meaning in astrology.
+- [Aculeus, the sting of the Scorpion](https://3suns.app/fixed-stars/aculeus): Aculeus at 26°10′ Sagittarius: position, nature and meaning in astrology.
+- [Acumen, the sting of the Scorpion](https://3suns.app/fixed-stars/acumen): Acumen at 29°05′ Sagittarius: position, nature and meaning in astrology.
+- [Facies, the face of the Archer](https://3suns.app/fixed-stars/facies): Facies at 8°41′ Capricorn: position, nature and meaning in astrology.
+- [Vega, the lyre of Orpheus](https://3suns.app/fixed-stars/vega): Vega at 15°41′ Capricorn: position, nature and meaning in astrology.
+- [Altair, the neck of the Eagle](https://3suns.app/fixed-stars/altair): Altair at 2°09′ Aquarius: position, nature and meaning in astrology.
+- [Sadalsuud, the left shoulder of the Water-bearer](https://3suns.app/fixed-stars/sadalsuud): Sadalsuud at 23°46′ Aquarius: position, nature and meaning in astrology.
+- [Deneb Algedi, the tail of the Sea-goat](https://3suns.app/fixed-stars/deneb-algedi): Deneb Algedi at 23°55′ Aquarius: position, nature and meaning in astrology.
+- [Sadalmelik, the right shoulder of the Water-bearer](https://3suns.app/fixed-stars/sadalmelik): Sadalmelik at 3°43′ Pisces: position, nature and meaning in astrology.
+- [Fomalhaut, the mouth of the Southern Fish](https://3suns.app/fixed-stars/fomalhaut): Fomalhaut at 4°14′ Pisces: position, nature and meaning in astrology.
+- [Deneb Adige, the tail of the Swan](https://3suns.app/fixed-stars/deneb-adige): Deneb Adige at 5°41′ Pisces: position, nature and meaning in astrology.
+- [Achernar, the end of the River](https://3suns.app/fixed-stars/achernar): Achernar at 15°41′ Pisces: position, nature and meaning in astrology.
+- [Markab, the saddle of the Winged Horse](https://3suns.app/fixed-stars/markab): Markab at 23°51′ Pisces: position, nature and meaning in astrology.
+- [Scheat, the leg of the Winged Horse](https://3suns.app/fixed-stars/scheat): Scheat at 29°45′ Pisces: position, nature and meaning in astrology.
+
+- [Table of essential dignities](https://3suns.app/table-of-essential-dignities): Rulers, exaltations, triplicities, terms and faces of all twelve signs.
+- [Aries, degree by degree](https://3suns.app/essential-dignities/aries): Rulers, terms, faces and the almuten of every degree of Aries.
+- [Taurus, degree by degree](https://3suns.app/essential-dignities/taurus): Rulers, terms, faces and the almuten of every degree of Taurus.
+- [Gemini, degree by degree](https://3suns.app/essential-dignities/gemini): Rulers, terms, faces and the almuten of every degree of Gemini.
+- [Cancer, degree by degree](https://3suns.app/essential-dignities/cancer): Rulers, terms, faces and the almuten of every degree of Cancer.
+- [Leo, degree by degree](https://3suns.app/essential-dignities/leo): Rulers, terms, faces and the almuten of every degree of Leo.
+- [Virgo, degree by degree](https://3suns.app/essential-dignities/virgo): Rulers, terms, faces and the almuten of every degree of Virgo.
+- [Libra, degree by degree](https://3suns.app/essential-dignities/libra): Rulers, terms, faces and the almuten of every degree of Libra.
+- [Scorpio, degree by degree](https://3suns.app/essential-dignities/scorpio): Rulers, terms, faces and the almuten of every degree of Scorpio.
+- [Sagittarius, degree by degree](https://3suns.app/essential-dignities/sagittarius): Rulers, terms, faces and the almuten of every degree of Sagittarius.
+- [Capricorn, degree by degree](https://3suns.app/essential-dignities/capricorn): Rulers, terms, faces and the almuten of every degree of Capricorn.
+- [Aquarius, degree by degree](https://3suns.app/essential-dignities/aquarius): Rulers, terms, faces and the almuten of every degree of Aquarius.
+- [Pisces, degree by degree](https://3suns.app/essential-dignities/pisces): Rulers, terms, faces and the almuten of every degree of Pisces.
 
 ## Key facts
 
