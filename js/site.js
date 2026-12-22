@@ -198,13 +198,13 @@
       win.classList.add("swap");
       setTimeout(function () {
         shot.setAttribute("data-shot", t);
-        shot.src = "img/app-" + (t === "paper" ? "paper" : "natal") + ".webp";
+        shot.src = "img/tour/app-" + (t === "paper" ? "paper" : "night") + ".webp";
         if (shotName) shotName.textContent = t === "paper" ? "Paper" : "Night";
         win.classList.remove("swap");
       }, reduce ? 0 : 200);
     });
   });
-  if (shot) setTimeout(function () { preload("img/app-" + (shot.getAttribute("data-shot") === "paper" ? "natal" : "paper") + ".webp"); }, 5000);
+  if (shot) setTimeout(function () { preload("img/tour/app-" + (shot.getAttribute("data-shot") === "paper" ? "night" : "paper") + ".webp"); }, 5000);
 
   /* ---------- kinds of chart: one wheel, switched by the buttons beside it ---------- */
   var kindFig = $("#kind-fig");
@@ -245,9 +245,21 @@
         if (panel) { panel.hidden = !on; panel.classList.toggle("is-on", on); }
       });
       if (focus) tabs[idx].focus();
+      if (next) { back.disabled = idx === 0; next.disabled = idx === tabs.length - 1; $("b", next).textContent = idx < tabs.length - 1 ? nameOf(tabs[idx + 1]) : ""; }
     };
+    // on a phone the window is under the whole list: bring it into view, and step on from there
+    var stage = $(".tour-stage"), back = $("#tour-back"), next = $("#tour-next");
+    var nameOf = function (t) { return $("span", t).textContent; };
+    var show = function (always) {
+      var top = stage.getBoundingClientRect().top;
+      if (always || top > window.innerHeight * 0.6) stage.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    };
+    if (next) {
+      back.addEventListener("click", function () { select(idx - 1); show(true); });
+      next.addEventListener("click", function () { select(idx + 1); show(true); });
+    }
     tabs.forEach(function (t, i) {
-      t.addEventListener("click", function () { select(i); });
+      t.addEventListener("click", function () { select(i); show(false); });
       // fetch a feature's window as soon as the pointer is over its name
       t.addEventListener("pointerenter", function () { var p = panelOf(t); $$("img", p).forEach(function (im) { preload(im.getAttribute("src")); }); });
       t.addEventListener("keydown", function (e) {
