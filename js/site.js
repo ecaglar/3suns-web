@@ -198,13 +198,13 @@
       win.classList.add("swap");
       setTimeout(function () {
         shot.setAttribute("data-shot", t);
-        shot.src = "img/tour/app-" + (t === "paper" ? "paper" : "night") + ".webp";
+        shot.src = "img/app/app-" + (t === "paper" ? "paper" : "night") + ".webp";
         if (shotName) shotName.textContent = t === "paper" ? "Paper" : "Night";
         win.classList.remove("swap");
       }, reduce ? 0 : 200);
     });
   });
-  if (shot) setTimeout(function () { preload("img/tour/app-" + (shot.getAttribute("data-shot") === "paper" ? "night" : "paper") + ".webp"); }, 5000);
+  if (shot) setTimeout(function () { preload("img/app/app-" + (shot.getAttribute("data-shot") === "paper" ? "night" : "paper") + ".webp"); }, 5000);
 
   /* ---------- kinds of chart: one wheel, switched by the buttons beside it ---------- */
   var kindFig = $("#kind-fig");
