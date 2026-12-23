@@ -10,6 +10,8 @@
 - [Primary directions](https://3suns.app/primary-directions): the six methods, eight keys, latitude choices, significators and promissors, and how the arcs are checked
 - [3suns for Mac](https://3suns.app/mac): native builds for Apple Silicon and Intel, macOS 11 or later, notarized by Apple, which version to choose, offline use and updates
 - [Privacy policy](https://3suns.app/privacy): charts stay on the user's computer; the app only goes online for its licence key and updates; the website counts visits without cookies
+- [Pricing](https://3suns.app/buy): a 3suns licence for one computer, $49 a year (renews until cancelled) or $149 once for a lifetime licence with every future version (launch prices); a 2-week trial key by email first
+- [Terms of sale and licence](https://3suns.app/terms) and [Refund policy](https://3suns.app/refund): sold by Karia LLC through Paddle (Merchant of Record), 30-day money-back
 
 ## Learn
 
