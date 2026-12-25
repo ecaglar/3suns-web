@@ -58,7 +58,7 @@
 <section class="hero" id="top">
   <div class="wrap hero-in">
     <div class="hero-copy">
-      <a class="pill" href="#features"><span class="dot sun-gold" aria-hidden="true"></span><span>New: horary, lunar mansions and a sky calendar you can print</span></a>
+      <a class="pill" href="#features"><span class="dot sun-gold" aria-hidden="true"></span><span>New: any chart on each ring, and chart sheets for your slides</span></a>
       <h1>Astrology software, <em>a generation ahead.</em></h1>
       <p class="lede">Every chart, forecast and client report in one fast window, checked to a hundredth of an arc second.</p>
       <div class="get">
@@ -213,7 +213,7 @@
   </div>
 </section>
 
-<!-- FEATURES: twenty-two parts of the program, one window each -->
+<!-- FEATURES: twenty-five parts of the program, one window each -->
 <section class="sec" id="features">
   <div class="wrap">
     <header class="sec-head">
@@ -221,7 +221,7 @@
         <p class="eyebrow"><span class="dot sun-lilac" aria-hidden="true"></span>Inside 3suns</p>
         <h2>Every technique you reach for, <em>one click away.</em></h2>
       </div>
-      <p>Twenty-two parts of the program, shown as they are, in the order of a consultation: the chart, what is coming, the older traditions, and the tools for a closer look.</p>
+      <p>Twenty-five parts of the program, shown as they are, in the order of a consultation: the chart, what is coming, the older traditions, and the tools for a closer look.</p>
     </header>
     <div class="tour">
       <div class="tour-rail" role="tablist" aria-label="Modules" aria-orientation="vertical" id="tour-rail">
@@ -229,36 +229,39 @@
         <button type="button" role="tab" id="tab-transits" aria-controls="panel-transits" aria-selected="true" class="is-on"><i aria-hidden="true">01</i><span>Transits</span></button>
         <button type="button" role="tab" id="tab-notes" aria-controls="panel-notes" aria-selected="false" tabindex="-1"><i aria-hidden="true">02</i><span>Notes</span></button>
         <button type="button" role="tab" id="tab-synastry" aria-controls="panel-synastry" aria-selected="false" tabindex="-1"><i aria-hidden="true">03</i><span>Relationships</span></button>
-        <button type="button" role="tab" id="tab-reading" aria-controls="panel-reading" aria-selected="false" tabindex="-1"><i aria-hidden="true">04</i><span>Reading</span></button>
-        <button type="button" role="tab" id="tab-styles" aria-controls="panel-styles" aria-selected="false" tabindex="-1"><i aria-hidden="true">05</i><span>Chart styles</span></button>
+        <button type="button" role="tab" id="tab-biwheel" aria-controls="panel-biwheel" aria-selected="false" tabindex="-1"><i aria-hidden="true">04</i><span>Bi-wheel</span><em class="new">New</em></button>
+        <button type="button" role="tab" id="tab-reading" aria-controls="panel-reading" aria-selected="false" tabindex="-1"><i aria-hidden="true">05</i><span>Reading</span></button>
+        <button type="button" role="tab" id="tab-styles" aria-controls="panel-styles" aria-selected="false" tabindex="-1"><i aria-hidden="true">06</i><span>Chart styles</span></button>
+        <button type="button" role="tab" id="tab-sheet" aria-controls="panel-sheet" aria-selected="false" tabindex="-1"><i aria-hidden="true">07</i><span>Chart sheet</span><em class="new">New</em></button>
         <p class="tour-group" role="presentation">What is coming</p>
-        <button type="button" role="tab" id="tab-forecast" aria-controls="panel-forecast" aria-selected="false" tabindex="-1"><i aria-hidden="true">06</i><span>Forecast</span></button>
-        <button type="button" role="tab" id="tab-houses" aria-controls="panel-houses" aria-selected="false" tabindex="-1"><i aria-hidden="true">07</i><span>House dates</span><em class="new">New</em></button>
-        <button type="button" role="tab" id="tab-calendar" aria-controls="panel-calendar" aria-selected="false" tabindex="-1"><i aria-hidden="true">08</i><span>Sky calendar</span><em class="new">New</em></button>
-        <button type="button" role="tab" id="tab-ephemeris" aria-controls="panel-ephemeris" aria-selected="false" tabindex="-1"><i aria-hidden="true">09</i><span>Ephemeris</span></button>
-        <button type="button" role="tab" id="tab-timing" aria-controls="panel-timing" aria-selected="false" tabindex="-1"><i aria-hidden="true">10</i><span>Time lords</span></button>
-        <button type="button" role="tab" id="tab-directions" aria-controls="panel-directions" aria-selected="false" tabindex="-1"><i aria-hidden="true">11</i><span>Directions</span></button>
+        <button type="button" role="tab" id="tab-forecast" aria-controls="panel-forecast" aria-selected="false" tabindex="-1"><i aria-hidden="true">08</i><span>Forecast</span></button>
+        <button type="button" role="tab" id="tab-houses" aria-controls="panel-houses" aria-selected="false" tabindex="-1"><i aria-hidden="true">09</i><span>House dates</span></button>
+        <button type="button" role="tab" id="tab-calendar" aria-controls="panel-calendar" aria-selected="false" tabindex="-1"><i aria-hidden="true">10</i><span>Sky calendar</span></button>
+        <button type="button" role="tab" id="tab-ephemeris" aria-controls="panel-ephemeris" aria-selected="false" tabindex="-1"><i aria-hidden="true">11</i><span>Ephemeris</span></button>
+        <button type="button" role="tab" id="tab-timing" aria-controls="panel-timing" aria-selected="false" tabindex="-1"><i aria-hidden="true">12</i><span>Time lords</span></button>
+        <button type="button" role="tab" id="tab-directions" aria-controls="panel-directions" aria-selected="false" tabindex="-1"><i aria-hidden="true">13</i><span>Directions</span></button>
         <p class="tour-group" role="presentation">Tradition</p>
-        <button type="button" role="tab" id="tab-traditional" aria-controls="panel-traditional" aria-selected="false" tabindex="-1"><i aria-hidden="true">12</i><span>Dignities</span></button>
-        <button type="button" role="tab" id="tab-horary" aria-controls="panel-horary" aria-selected="false" tabindex="-1"><i aria-hidden="true">13</i><span>Horary</span><em class="new">New</em></button>
-        <button type="button" role="tab" id="tab-mansions" aria-controls="panel-mansions" aria-selected="false" tabindex="-1"><i aria-hidden="true">14</i><span>Lunar mansions</span><em class="new">New</em></button>
-        <button type="button" role="tab" id="tab-methods" aria-controls="panel-methods" aria-selected="false" tabindex="-1"><i aria-hidden="true">15</i><span>Methods</span></button>
+        <button type="button" role="tab" id="tab-traditional" aria-controls="panel-traditional" aria-selected="false" tabindex="-1"><i aria-hidden="true">14</i><span>Dignities</span></button>
+        <button type="button" role="tab" id="tab-horary" aria-controls="panel-horary" aria-selected="false" tabindex="-1"><i aria-hidden="true">15</i><span>Horary</span></button>
+        <button type="button" role="tab" id="tab-mansions" aria-controls="panel-mansions" aria-selected="false" tabindex="-1"><i aria-hidden="true">16</i><span>Lunar mansions</span></button>
+        <button type="button" role="tab" id="tab-methods" aria-controls="panel-methods" aria-selected="false" tabindex="-1"><i aria-hidden="true">17</i><span>Methods</span></button>
         <p class="tour-group" role="presentation">More techniques</p>
-        <button type="button" role="tab" id="tab-search" aria-controls="panel-search" aria-selected="false" tabindex="-1"><i aria-hidden="true">16</i><span>Find a date</span></button>
-        <button type="button" role="tab" id="tab-rectify" aria-controls="panel-rectify" aria-selected="false" tabindex="-1"><i aria-hidden="true">17</i><span>Rectify</span><em class="new">New</em></button>
-        <button type="button" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="false" tabindex="-1"><i aria-hidden="true">18</i><span>Map</span></button>
-        <button type="button" role="tab" id="tab-midpoints" aria-controls="panel-midpoints" aria-selected="false" tabindex="-1"><i aria-hidden="true">19</i><span>Midpoints</span></button>
-        <button type="button" role="tab" id="tab-vedic" aria-controls="panel-vedic" aria-selected="false" tabindex="-1"><i aria-hidden="true">20</i><span>Vedic</span></button>
+        <button type="button" role="tab" id="tab-search" aria-controls="panel-search" aria-selected="false" tabindex="-1"><i aria-hidden="true">18</i><span>Find a date</span></button>
+        <button type="button" role="tab" id="tab-birthtime" aria-controls="panel-birthtime" aria-selected="false" tabindex="-1"><i aria-hidden="true">19</i><span>Birth time</span><em class="new">New</em></button>
+        <button type="button" role="tab" id="tab-rectify" aria-controls="panel-rectify" aria-selected="false" tabindex="-1"><i aria-hidden="true">20</i><span>Rectify</span></button>
+        <button type="button" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="false" tabindex="-1"><i aria-hidden="true">21</i><span>Map</span></button>
+        <button type="button" role="tab" id="tab-midpoints" aria-controls="panel-midpoints" aria-selected="false" tabindex="-1"><i aria-hidden="true">22</i><span>Midpoints</span></button>
+        <button type="button" role="tab" id="tab-vedic" aria-controls="panel-vedic" aria-selected="false" tabindex="-1"><i aria-hidden="true">23</i><span>Vedic</span></button>
         <p class="tour-group" role="presentation">Your way of working</p>
-        <button type="button" role="tab" id="tab-minimal" aria-controls="panel-minimal" aria-selected="false" tabindex="-1"><i aria-hidden="true">21</i><span>Minimal</span></button>
-        <button type="button" role="tab" id="tab-palette" aria-controls="panel-palette" aria-selected="false" tabindex="-1"><i aria-hidden="true">22</i><span>Find anything</span></button>
+        <button type="button" role="tab" id="tab-minimal" aria-controls="panel-minimal" aria-selected="false" tabindex="-1"><i aria-hidden="true">24</i><span>Minimal</span></button>
+        <button type="button" role="tab" id="tab-palette" aria-controls="panel-palette" aria-selected="false" tabindex="-1"><i aria-hidden="true">25</i><span>Find anything</span></button>
       </div>
       <div class="tour-stage">
         <span class="sun sun-lilac" aria-hidden="true"></span>
         <div class="panel is-on" role="tabpanel" id="panel-transits" aria-labelledby="tab-transits">
           <figure>
             <div class="win"><img src="img/app/t-transits.webp" width="1920" height="1200" alt="The natal chart of a fictional client with today's transits around it, both sets of positions on the right and the time bar below" loading="lazy"><img class="float" style="--l:17.4%;--t:83.5%;--w:66%" src="img/app/d-transits.webp" width="1300" height="236" alt="" loading="lazy"></div>
-            <figcaption class="cap">Plate 01 of 22 · Transits</figcaption>
+            <figcaption class="cap">Plate 01 of 25 · Transits</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Play the sky around the chart</h3>
@@ -271,7 +274,7 @@
         <div class="panel" role="tabpanel" id="panel-notes" aria-labelledby="tab-notes" hidden>
           <figure>
             <div class="win"><img src="img/app/t-notes.webp" width="1920" height="1200" alt="A natal chart with the Notes tab open beside it: a note with a drawn-on picture of the wheel, then a prediction" loading="lazy"><img class="float" style="--l:72%;--t:27%;--w:27%" src="img/app/d-notes.webp" width="840" height="1094" alt="A note with a picture of the wheel: two planets circled in red, with an arrow and the words the studio partners" loading="lazy"></div>
-            <figcaption class="cap">Plate 02 of 22 · Notes</figcaption>
+            <figcaption class="cap">Plate 02 of 25 · Notes</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Notes that know the chart</h3>
@@ -284,7 +287,7 @@
         <div class="panel" role="tabpanel" id="panel-synastry" aria-labelledby="tab-synastry" hidden>
           <figure>
             <div class="win"><img src="img/app/t-synastry.webp" width="1920" height="1200" alt="A synastry biwheel of two fictional people with both sets of positions and their contacts on the right" loading="lazy"><img class="float" style="--l:-1.5%;--t:62%;--w:37%" src="img/app/d-composite.webp" width="1000" height="474" alt="The composite settings with five fictional people in one group composite" loading="lazy"></div>
-            <figcaption class="cap">Plate 03 of 22 · Relationships</figcaption>
+            <figcaption class="cap">Plate 03 of 25 · Relationships</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Two charts, or the whole group</h3>
@@ -294,10 +297,24 @@
             </div>
           </div>
         </div>
+        <div class="panel" role="tabpanel" id="panel-biwheel" aria-labelledby="tab-biwheel" hidden>
+          <figure>
+            <div class="win"><img src="img/app/t-biwheel.webp" width="1920" height="1200" alt="A bi-wheel of a fictional client: the natal chart inside and the 2026 solar return outside, with both sets of positions and their closest contacts on the right" loading="lazy"><img class="float" style="--l:-1.5%;--t:69%;--w:27%" src="img/app/d-biwheel.webp" width="1100" height="594" alt="The ring settings: the natal chart inside, the solar return for 2026 outside, with buttons to swap them and to add a ring" loading="lazy"></div>
+            <figcaption class="cap">Plate 04 of 25 · Bi-wheel</figcaption>
+          </figure>
+          <div class="panel-text">
+            <h3>Any chart on each ring</h3>
+            <div>
+              <p>Pick what goes inside and what goes outside: the natal chart, transits, progressions, solar arc, a solar, lunar or planet return, a relocated or harmonic chart, or somebody else's chart. Put a birth chart against its solar return, or this year's return against last year's, then swap the two with one click. Add a third and a fourth ring when you need them. The positions and the aspect grid follow the charts you picked.</p>
+              <ul class="chips"><li>Natal and solar return</li><li>Two years side by side</li><li>Another person's chart</li><li>Swap in one click</li><li>Tri-wheel and quad-wheel</li><li>Aspect grid between the charts</li></ul>
+              <p class="panel-more"><a href="/biwheels">How to read a bi-wheel</a></p>
+            </div>
+          </div>
+        </div>
         <div class="panel" role="tabpanel" id="panel-reading" aria-labelledby="tab-reading" hidden>
           <figure>
             <div class="win"><img src="img/app/t-reading.webp" width="1920" height="1200" alt="A natal chart with the written reading open beside it: Sun in Aries, Moon in Cancer and Pisces rising" loading="lazy"></div>
-            <figcaption class="cap">Plate 04 of 22 · Reading</figcaption>
+            <figcaption class="cap">Plate 05 of 25 · Reading</figcaption>
           </figure>
           <div class="panel-text">
             <h3>The reading, beside the wheel</h3>
@@ -310,7 +327,7 @@
         <div class="panel" role="tabpanel" id="panel-styles" aria-labelledby="tab-styles" hidden>
           <figure>
             <div class="win"><img src="img/app/t-styles.webp" width="1920" height="1200" alt="The chart style menu open over a natal chart in the Classic style, showing the built-in styles and the display options" loading="lazy"><img class="float" style="--l:1%;--t:40%;--w:34%" src="img/light/w-terms.webp" width="760" height="760" alt="The same chart in the Classic style with rings for the terms and faces around the zodiac and every cusp degree" loading="lazy"></div>
-            <figcaption class="cap">Plate 05 of 22 · Chart styles</figcaption>
+            <figcaption class="cap">Plate 06 of 25 · Chart styles</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Make the wheel yours</h3>
@@ -320,10 +337,23 @@
             </div>
           </div>
         </div>
+        <div class="panel" role="tabpanel" id="panel-sheet" aria-labelledby="tab-sheet" hidden>
+          <figure>
+            <div class="win"><img src="img/app/t-sheet.webp" width="1920" height="1200" alt="The chart sheet: a slide titled Lena Hart: the year ahead with four charts of a fictional client, and the list of charts and the copy and save buttons on the right" loading="lazy"></div>
+            <figcaption class="cap">Plate 07 of 25 · Chart sheet</figcaption>
+          </figure>
+          <div class="panel-text">
+            <h3>Several charts on one slide</h3>
+            <div>
+              <p>Put two to six charts of any type on one page, for a class, a talk or a client. Show each one as a wheel or as a table such as its aspect grid, drag them into order and give the page a title. Then copy the page and paste it into PowerPoint, Keynote or Word, or save it as a PowerPoint file, a PDF or a picture. In the PowerPoint file every chart is a picture you can move and the words are text you can edit.</p>
+              <ul class="chips"><li>2 to 6 charts on a page</li><li>Any chart type</li><li>Wheels or aspect grids</li><li>Slide or printed page</li><li>Copy and paste</li><li>PowerPoint, PDF or picture</li><li>Copy one table on its own</li></ul>
+            </div>
+          </div>
+        </div>
         <div class="panel" role="tabpanel" id="panel-forecast" aria-labelledby="tab-forecast" hidden>
           <figure>
             <div class="win"><img src="img/app/t-forecast.webp" width="1920" height="1200" alt="The forecast timeline: rows for the planets entering a sign or a natal house at the top, then a year of transits and progressions as bars with each exact pass marked" loading="lazy"></div>
-            <figcaption class="cap">Plate 06 of 22 · Forecast</figcaption>
+            <figcaption class="cap">Plate 08 of 25 · Forecast</figcaption>
           </figure>
           <div class="panel-text">
             <h3>A year of transits on one screen</h3>
@@ -336,7 +366,7 @@
         <div class="panel" role="tabpanel" id="panel-houses" aria-labelledby="tab-houses" hidden>
           <figure>
             <div class="win"><img src="img/app/t-houses.webp" width="1920" height="1200" alt="A table of every transiting planet with the natal house it is in, the day it came in, the day it leaves and how much of the stay is over; Uranus is open with all six crossings dated" loading="lazy"></div>
-            <figcaption class="cap">Plate 07 of 22 · House dates</figcaption>
+            <figcaption class="cap">Plate 09 of 25 · House dates</figcaption>
           </figure>
           <div class="panel-text">
             <h3>When did it start, and when does it end?</h3>
@@ -349,7 +379,7 @@
         <div class="panel" role="tabpanel" id="panel-calendar" aria-labelledby="tab-calendar" hidden>
           <figure>
             <div class="win"><img src="img/app/t-calendar.webp" width="1920" height="1200" alt="A month calendar of the sky with aspects, Moon phases, ingresses and stations on their days, and the events of 8 December in words on the right" loading="lazy"><img class="float" style="--l:68%;--t:58%;--w:33%" src="img/app/d-calprint.webp" width="1600" height="1114" alt="The same month as a printed page" loading="lazy"></div>
-            <figcaption class="cap">Plate 08 of 22 · Sky calendar</figcaption>
+            <figcaption class="cap">Plate 10 of 25 · Sky calendar</figcaption>
           </figure>
           <div class="panel-text">
             <h3>A calendar of the sky, to read or print</h3>
@@ -362,7 +392,7 @@
         <div class="panel" role="tabpanel" id="panel-ephemeris" aria-labelledby="tab-ephemeris" hidden>
           <figure>
             <div class="win"><img src="img/app/t-ephemeris.webp" width="1920" height="1200" alt="A graphic ephemeris on a 90 degree scale with the paths of the transiting planets crossing the natal points, an aspect glyph at each crossing" loading="lazy"></div>
-            <figcaption class="cap">Plate 09 of 22 · Ephemeris</figcaption>
+            <figcaption class="cap">Plate 11 of 25 · Ephemeris</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Graphic ephemeris</h3>
@@ -375,7 +405,7 @@
         <div class="panel" role="tabpanel" id="panel-timing" aria-labelledby="tab-timing" hidden>
           <figure>
             <div class="win"><img src="img/app/t-timing.webp" width="1920" height="1200" alt="Annual profections with the lord of the year and the months, next to the firdaria periods with the running period marked" loading="lazy"><img class="float" style="--l:73%;--t:32%;--w:27%" src="img/app/d-decennials.webp" width="900" height="1128" alt="The decennials of the same chart: Mars, then Mars, then Jupiter running now" loading="lazy"></div>
-            <figcaption class="cap">Plate 10 of 22 · Time lords</figcaption>
+            <figcaption class="cap">Plate 12 of 25 · Time lords</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Four ways to read the time</h3>
@@ -388,7 +418,7 @@
         <div class="panel" role="tabpanel" id="panel-directions" aria-labelledby="tab-directions" hidden>
           <figure>
             <div class="win"><img src="img/app/t-directions.webp" width="1920" height="1200" alt="Primary directions of a fictional chart for the next ten years, with a line at today and the method, key, latitude and promissor choices on the right" loading="lazy"></div>
-            <figcaption class="cap">Plate 11 of 22 · Directions</figcaption>
+            <figcaption class="cap">Plate 13 of 25 · Directions</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Primary directions and circumambulations</h3>
@@ -402,7 +432,7 @@
         <div class="panel" role="tabpanel" id="panel-traditional" aria-labelledby="tab-traditional" hidden>
           <figure>
             <div class="win"><img src="img/app/t-hyleg.webp" width="1920" height="1200" alt="The hyleg and the alcocoden with every step of the rule, next to a temperament table that ends in sanguine" loading="lazy"></div>
-            <figcaption class="cap">Plate 12 of 22 · Dignities</figcaption>
+            <figcaption class="cap">Plate 14 of 25 · Dignities</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Every step of the rule, in the open</h3>
@@ -415,7 +445,7 @@
         <div class="panel" role="tabpanel" id="panel-horary" aria-labelledby="tab-horary" hidden>
           <figure>
             <div class="win"><img src="img/app/t-horary.webp" width="1920" height="1200" alt="The horary table for the question Will I get the job: the house of the matter picked, with Mercury, Saturn and the Moon as significators and their condition" loading="lazy"><img class="float" style="--l:17%;--t:56.4%;--w:46%" src="img/app/d-horary.webp" width="1100" height="482" alt="Do the rulers meet? Mercury comes to the trine of Saturn on 11 December, before either changes sign" loading="lazy"></div>
-            <figcaption class="cap">Plate 13 of 22 · Horary</figcaption>
+            <figcaption class="cap">Plate 15 of 25 · Horary</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Will it happen, and what is in the way?</h3>
@@ -429,7 +459,7 @@
         <div class="panel" role="tabpanel" id="panel-mansions" aria-labelledby="tab-mansions" hidden>
           <figure>
             <div class="win"><img src="img/app/t-mansions.webp" width="1920" height="1200" alt="The lunar mansions of a fictional chart: the Moon's mansion at birth and now, and the list of the 28 mansions sorted by what they help and hinder" loading="lazy"></div>
-            <figcaption class="cap">Plate 14 of 22 · Lunar mansions</figcaption>
+            <figcaption class="cap">Plate 16 of 25 · Lunar mansions</figcaption>
           </figure>
           <div class="panel-text">
             <h3>The Moon's 28 stations</h3>
@@ -443,7 +473,7 @@
         <div class="panel" role="tabpanel" id="panel-methods" aria-labelledby="tab-methods" hidden>
           <figure>
             <div class="win"><img src="img/app/t-methods.webp" width="1920" height="1200" alt="The almuten method editor: the places that count, the terms, the triplicity rulers and the points for each dignity, with the score table showing what changes before saving" loading="lazy"></div>
-            <figcaption class="cap">Plate 15 of 22 · Methods</figcaption>
+            <figcaption class="cap">Plate 17 of 25 · Methods</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Your method, not a fixed one</h3>
@@ -456,7 +486,7 @@
         <div class="panel" role="tabpanel" id="panel-search" aria-labelledby="tab-search" hidden>
           <figure>
             <div class="win"><img src="img/app/t-search.webp" width="1920" height="1200" alt="The electional search with the windows it found, four of them ticked, and the chart of the one under the pointer shown beside it" loading="lazy"><img class="float" style="--l:-2%;--t:36%;--w:25%" src="img/app/d-compare.webp" width="1200" height="1499" alt="Four elected charts side by side on one page" loading="lazy"></div>
-            <figcaption class="cap">Plate 16 of 22 · Find a date</figcaption>
+            <figcaption class="cap">Plate 18 of 25 · Find a date</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Find the right moment, then compare</h3>
@@ -466,16 +496,29 @@
             </div>
           </div>
         </div>
+        <div class="panel" role="tabpanel" id="panel-birthtime" aria-labelledby="tab-birthtime" hidden>
+          <figure>
+            <div class="win"><img src="img/app/t-birthtime.webp" width="1920" height="1200" alt="A natal chart with the birth time bar under it, two degrees of the Ascendant later than the recorded time, and the birth day as a timeline with a dot for every planet on an angle" loading="lazy"><img class="float" style="--l:17.1%;--t:86.3%;--w:64.1%" src="img/app/d-birthtime.webp" width="1500" height="154" alt="" loading="lazy"></div>
+            <figcaption class="cap">Plate 19 of 25 · Birth time</figcaption>
+          </figure>
+          <div class="panel-text">
+            <h3>Move the birth time and watch the angles</h3>
+            <div>
+              <p>Step the birth time by any number of seconds, minutes, hours or days, or turn the Ascendant or the Midheaven one degree at a time and let the clock follow. The wheel, the houses and the positions move with it. Below is the whole birth day as a timeline: each dot is a moment when a planet stands on an angle, and a click takes the chart there. Go back to the recorded time whenever you like, or save the one you found.</p>
+              <ul class="chips"><li>Seconds to days</li><li>By degrees of the AC or MC</li><li>The birth day as a timeline</li><li>Planets on the angles</li><li>Play and pause</li><li>Save the time you find</li></ul>
+            </div>
+          </div>
+        </div>
         <div class="panel" role="tabpanel" id="panel-rectify" aria-labelledby="tab-rectify" hidden>
           <figure>
             <div class="win"><img src="img/app/t-rectify.webp" width="1920" height="1200" alt="A chart with the birth time finder open: a time that fits four of five life events, with the solar arcs and transits that touch the angles at each event" loading="lazy"></div>
-            <figcaption class="cap">Plate 17 of 22 · Rectify</figcaption>
+            <figcaption class="cap">Plate 20 of 25 · Rectify</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Find the birth time from life events</h3>
             <div>
-              <p>Enter a few dates, such as a marriage, a move or a new job, and 3suns goes through the times around the recorded one, or the whole day when nothing is known. For each time that fits, it shows why: which solar arcs, progressions and transits touch the Ascendant or MC at each event, and how close. You can also step the birth time by anything from a second to a day and watch the angles move.</p>
-              <ul class="chips"><li>From life events</li><li>The reason for every fit</li><li>Solar arcs, progressions, transits</li><li>Known or unknown time</li><li>1 second to 1 day steps</li><li>Try a time, then save it</li></ul>
+              <p>Enter a few dates, such as a marriage, a move or a new job, and 3suns goes through the times around the recorded one, or the whole day when nothing is known. For each time that fits, it shows why: which solar arcs, progressions and transits touch the Ascendant or MC at each event, and how close.</p>
+              <ul class="chips"><li>From life events</li><li>The reason for every fit</li><li>Solar arcs, progressions, transits</li><li>Known or unknown time</li><li>Try a time, then save it</li></ul>
               <p class="panel-more"><a href="/chart-rectification">How rectification works</a></p>
             </div>
           </div>
@@ -483,7 +526,7 @@
         <div class="panel" role="tabpanel" id="panel-map" aria-labelledby="tab-map" hidden>
           <figure>
             <div class="win"><img src="img/app/t-map.webp" width="1920" height="1200" alt="A world map with the rising, setting and culminating lines of each planet" loading="lazy"></div>
-            <figcaption class="cap">Plate 18 of 22 · Map</figcaption>
+            <figcaption class="cap">Plate 21 of 25 · Map</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Your chart, mapped onto the world</h3>
@@ -496,7 +539,7 @@
         <div class="panel" role="tabpanel" id="panel-midpoints" aria-labelledby="tab-midpoints" hidden>
           <figure>
             <div class="win"><img src="img/app/t-midpoints.webp" width="1920" height="1200" alt="A 90 degree dial with its pointer and the points of a natal chart" loading="lazy"></div>
-            <figcaption class="cap">Plate 19 of 22 · Midpoints</figcaption>
+            <figcaption class="cap">Plate 22 of 25 · Midpoints</figcaption>
           </figure>
           <div class="panel-text">
             <h3>The 90° dial, built in</h3>
@@ -509,7 +552,7 @@
         <div class="panel" role="tabpanel" id="panel-vedic" aria-labelledby="tab-vedic" hidden>
           <figure>
             <div class="win"><img src="img/app/t-vedic.webp" width="1920" height="1200" alt="South Indian rasi and navamsa charts of a fictional client" loading="lazy"></div>
-            <figcaption class="cap">Plate 20 of 22 · Vedic</figcaption>
+            <figcaption class="cap">Plate 23 of 25 · Vedic</figcaption>
           </figure>
           <div class="panel-text">
             <h3>South or North Indian, your choice</h3>
@@ -522,7 +565,7 @@
         <div class="panel" role="tabpanel" id="panel-minimal" aria-labelledby="tab-minimal" hidden>
           <figure>
             <div class="win"><img src="img/app/t-minimal.webp" width="1920" height="1200" alt="The Minimal layout: the wheel without aspect lines and the positions beside it" loading="lazy"></div>
-            <figcaption class="cap">Plate 21 of 22 · Minimal</figcaption>
+            <figcaption class="cap">Plate 24 of 25 · Minimal</figcaption>
           </figure>
           <div class="panel-text">
             <h3>The full toolbox, or a quiet one</h3>
@@ -535,7 +578,7 @@
         <div class="panel" role="tabpanel" id="panel-palette" aria-labelledby="tab-palette" hidden>
           <figure>
             <div class="win"><img src="img/app/t-palette.webp" width="1920" height="1200" alt="The search open over the workspace, listing matching clients and commands" loading="lazy"></div>
-            <figcaption class="cap">Plate 22 of 22 · Find anything</figcaption>
+            <figcaption class="cap">Plate 25 of 25 · Find anything</figcaption>
           </figure>
           <div class="panel-text">
             <h3>Every client and command, a keystroke away</h3>
