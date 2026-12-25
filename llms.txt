@@ -189,7 +189,9 @@ Reference tables calculated with the 3suns engine: yearly sky calendars (times i
 ## Common questions
 
 - Does 3suns do horary astrology? Yes. Pick the house of the matter and the horary table shows the significators, the date they perfect, what comes first, the receptions and Lilly's considerations before judgement.
-- Can 3suns help rectify a birth time? Yes. Enter dated life events and it lists the birth times whose Ascendant and Midheaven fit them best, with the reason for each event, to try on the chart.
+- Can 3suns help rectify a birth time? Yes. Enter dated life events and it lists the birth times whose Ascendant and Midheaven fit them best, with the reason for each event, to try on the chart. The time bar also steps the birth time by seconds, minutes, hours or days, by degrees of the Ascendant or MC, or along a timeline of the birth day that marks when each planet stands on an angle.
+- Can 3suns put several charts on one page? Yes. The chart sheet puts 2 to 6 charts of any type on a slide or an A4 or Letter page, to copy into PowerPoint, Keynote or Word or to save as a PowerPoint file, a PDF or a picture.
+- Can 3suns compare any two charts? Yes. A bi-, tri- or quad-wheel takes any chart on each ring: the birth chart, solar, lunar or planet returns of any year, progressions, transits or another person's chart, and the inner two swap with one click.
 - Can 3suns open my Solar Fire charts? Yes. 3suns opens Solar Fire chart files (.SFcht) directly, with their notes, Rodden ratings and life events, on Mac and on Windows.
 - Does 3suns calculate primary directions? Yes: in zodiaco and in mundo (Placidus semi-arc, Placidus under the pole, Regiomontanus and Campanus), with eight keys, direct and converse, and a choice of latitude rules, on Mac and Windows.
 - Does 3suns need an account or an internet connection? No account. Charts stay on the computer. The app goes online only to check its licence key and to look for updates.
