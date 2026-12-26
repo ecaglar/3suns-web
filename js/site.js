@@ -198,13 +198,13 @@
       win.classList.add("swap");
       setTimeout(function () {
         shot.setAttribute("data-shot", t);
-        shot.src = "img/app/app-" + (t === "paper" ? "paper" : "night") + ".webp";
+        shot.src = "img/screens/app-" + (t === "paper" ? "paper" : "night") + ".webp";
         if (shotName) shotName.textContent = t === "paper" ? "Paper" : "Night";
         win.classList.remove("swap");
       }, reduce ? 0 : 200);
     });
   });
-  if (shot) setTimeout(function () { preload("img/app/app-" + (shot.getAttribute("data-shot") === "paper" ? "night" : "paper") + ".webp"); }, 5000);
+  if (shot) setTimeout(function () { preload("img/screens/app-" + (shot.getAttribute("data-shot") === "paper" ? "night" : "paper") + ".webp"); }, 5000);
 
   /* ---------- kinds of chart: one wheel, switched by the buttons beside it ---------- */
   var kindFig = $("#kind-fig");
@@ -258,6 +258,14 @@
       back.addEventListener("click", function () { select(idx - 1); show(true); });
       next.addEventListener("click", function () { select(idx + 1); show(true); });
     }
+    // a link such as #tour-rectify opens that part of the tour
+    var fromHash = function () {
+      var t = /^#tour-[a-z]+$/.test(location.hash) && document.getElementById("tab-" + location.hash.slice(6));
+      if (t) { select(tabs.indexOf(t)); requestAnimationFrame(function () { show(true); }); }
+    };
+    window.addEventListener("hashchange", fromHash);
+    $$('a[href^="#tour-"]').forEach(function (a) { a.addEventListener("click", function () { if (a.getAttribute("href") === location.hash) fromHash(); }); });
+    window.addEventListener("load", fromHash);
     tabs.forEach(function (t, i) {
       t.addEventListener("click", function () { select(i); show(false); });
       // fetch a feature's window as soon as the pointer is over its name
@@ -275,9 +283,9 @@
   /* ---------- report fan ---------- */
   var fan = $("#fan");
   var REPORTS = {
-    natal: { pages: ["r-natal-3", "r-natal-9", "r-natal-1"], alt: "Cover of a natal report for a fictional client, branded with an astrologer's name" },
-    year_ahead: { pages: ["r-year_ahead-7", "r-year_ahead-15", "r-year_ahead-1"], alt: "Cover of a Year Ahead report for a fictional client" },
-    relationship: { pages: ["r-relationship-3", "r-relationship-13", "r-relationship-1"], alt: "Cover of a Relationship report for two fictional partners" }
+    natal: { pages: ["reports/natal-3", "reports/natal-18", "reports/natal-1"], alt: "Cover of a natal report for a fictional client, branded with an astrologer's name" },
+    year_ahead: { pages: ["reports/year-ahead-7", "reports/year-ahead-16", "reports/year-ahead-1"], alt: "Cover of a Year Ahead report for a fictional client" },
+    relationship: { pages: ["reports/relationship-3", "reports/relationship-13", "reports/relationship-1"], alt: "Cover of a Relationship report for two fictional partners" }
   };
   if (fan) {
     var warmReports = function () { Object.keys(REPORTS).forEach(function (k) { REPORTS[k].pages.forEach(function (p) { preload("img/" + p + ".webp"); }); }); warmReports = function () {}; };
