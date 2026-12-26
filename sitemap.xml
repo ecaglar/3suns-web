@@ -3,7 +3,7 @@
   <url>
     <loc>https://3suns.app/</loc>
     <lastmod>2026-12-26</lastmod>
-    <image:image><image:loc>https://3suns.app/img/og/3suns.jpg</image:loc></image:image>
+    <image:image><image:loc>https://3suns.app/img/cards/3suns.jpg</image:loc></image:image>
     <image:image><image:loc>https://3suns.app/img/screens/app-paper.webp</image:loc></image:image>
   </url>
   <url>
@@ -35,8 +35,8 @@
   <url>
     <loc>https://3suns.app/primary-directions</loc>
     <lastmod>2026-12-17</lastmod>
-    <image:image><image:loc>https://3suns.app/img/t-directions.webp</image:loc></image:image>
-    <image:image><image:loc>https://3suns.app/img/d-circ.webp</image:loc></image:image>
+    <image:image><image:loc>https://3suns.app/img/screens/t-directions.webp</image:loc></image:image>
+    <image:image><image:loc>https://3suns.app/img/guide/d-circ.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://3suns.app/mac</loc>
