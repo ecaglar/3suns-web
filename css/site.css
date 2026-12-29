@@ -920,3 +920,17 @@ h2 em, h3 em { color: var(--paper-ink-2); }
 .not-sf b { display: block; font-size: 0.8125rem; color: var(--paper-accent); }
 @media (max-width: 900px) { .beyond-grid { gap: 28px 24px; } .beyond-item, .beyond-item.beyond-lead { grid-column: span 3; } }
 @media (max-width: 620px) { .beyond-item, .beyond-item.beyond-lead { grid-column: 1 / -1; } }
+/* help pages (/help, built by build_help.py) */
+.help [hidden] { display: none; }
+.help-path { font-size: 1rem; color: var(--paper-accent); }
+.help-path b { color: var(--paper-ink); font-weight: 600; }
+.help-fig { margin-top: 20px; }
+.help-shot { position: relative; overflow: hidden; border: 1px solid var(--paper-line); border-radius: 14px; }
+.help-shot img { display: block; width: 100%; height: auto; }
+.help-shot i { position: absolute; border-radius: 9px; box-shadow: 0 0 0 3px var(--paper-accent), 0 0 0 8px rgba(138, 90, 29, 0.22); }
+.help-mail { margin-top: 28px; padding: 14px 18px; border-radius: 12px; background: rgba(138, 90, 29, 0.07); }
+.help-q { display: grid; gap: 8px; }
+.help-q label { font-weight: 600; color: var(--paper-ink); }
+.help-q input { width: 100%; min-height: 52px; padding: 0 16px; border: 1px solid var(--paper-accent); border-radius: 12px; background: #fff; color: var(--paper-ink); font: inherit; font-size: 1.0625rem; }
+.help-q input:focus-visible { outline: 3px solid rgba(138, 90, 29, 0.3); outline-offset: 1px; }
+/* end of the help pages */
