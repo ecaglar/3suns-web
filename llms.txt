@@ -13,6 +13,22 @@
 - [Pricing](https://3suns.app/buy): a 3suns licence for one computer, $49 a year (renews until cancelled) or $149 once for a lifetime licence with every future version (launch prices); a 2-week trial key by email first
 - [Terms of sale and licence](https://3suns.app/terms) and [Refund policy](https://3suns.app/refund): sold by Karia LLC through Paddle (Merchant of Record), 30-day money-back
 
+## Help
+
+- [Help](https://3suns.app/help): how to use 3suns, one question per page
+- [Make the text on the chart bigger](https://3suns.app/help/make-chart-text-bigger): Set Glyphs and numbers to Large or Larger. Larger makes them about 40% bigger.
+- [Choose the planets and aspect lines you see](https://3suns.app/help/choose-planets-and-aspect-lines): Points hides or shows planets. Aspect lines chooses which ones get lines, so a busy chart gets calm.
+- [Open the panel beside the chart](https://3suns.app/help/open-the-side-panel): Positions, aspects, notes and readings are in the panel on the right. If it is closed, click the strip of buttons at the right edge.
+- [Write notes and add pictures](https://3suns.app/help/write-notes-on-a-chart): Open the Notes tab beside the chart and write. Type @ to link a planet, and it gets a gold mark on the wheel.
+- [Compare any charts, ring by ring](https://3suns.app/help/compare-charts-in-a-biwheel): In Bi-wheel you choose the chart for each ring: natal, solar return, progressions or another person. Swap turns them around.
+- [See when a transit enters and leaves a house](https://3suns.app/help/transits-through-houses): One row for each planet, with the day it came into the house and the day it leaves.
+- [Choose the dates of the timeline](https://3suns.app/help/choose-timeline-dates): The date button at the top right picks the next 3, 6 or 12 months, or any range up to five years, past or future.
+- [Save, copy or email a chart](https://3suns.app/help/save-copy-or-email-a-chart): Copy picture puts the chart on the clipboard, ready to paste into an email or a document. The same menu saves a PDF, PNG, JPEG or SVG.
+- [Print a page with the tables you choose](https://3suns.app/help/print-a-chart-with-tables): Tick the tables you want beside the wheel, then print the page or save it as a PDF.
+- [Bring in your charts from other programs](https://3suns.app/help/import-charts): Solar Fire files open directly, many at once. From astro.com, copy the aaf text and paste it.
+- [Delete charts, bring them back, sort them into files](https://3suns.app/help/delete-and-restore-charts): Point at a chart in the list and click the bin. Deleted charts stay under Recently deleted for 30 days.
+- [Change house system, orbs or coordinates](https://3suns.app/help/change-house-system-and-orbs): Settings, Calculations sets the house system for new charts and the orbs for every chart. To change one chart, click Edit above it.
+
 ## Learn
 
 Plain guides to astrology techniques: what each one is, why astrologers use it and how to read it, then how it works in 3suns.
