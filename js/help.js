@@ -106,6 +106,8 @@ function look() {
   found.hidden = !any;
   $("help-all").hidden = any;
   if (!any) return;
+  // an aspect is in the Timeline; no page is about it
+  if (/\b(conj|opp|squar|trine|sextil|quincunx)/i.test(s) && askWords(s).filter((w) => VOCAB.has(w)).every((w) => PLANET.has(w))) { r.pages = []; r.sure = false; }
   $("help-head").textContent = r.sure ? "Best matches" : r.pages.length ? "Closest pages" : "No page answers that yet";
   list.replaceChildren(...r.pages.map((p) => cards[p.id].cloneNode(true)));
   const at = whereIs(s);
