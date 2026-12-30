@@ -253,7 +253,6 @@ p { margin: 0; text-wrap: pretty; }
 .spec dt { font-size: var(--step--1); font-weight: 500; letter-spacing: 0.04em; color: var(--paper-ink-2); }
 .spec dd { margin: 0; font-family: var(--display); font-size: clamp(2.5rem, 1.7rem + 2.2vw, 3.75rem); line-height: 1; font-variant-numeric: lining-nums; }
 
-/* ---------- bring your charts (import) ---------- */
 a.pill { color: inherit; text-decoration: none; transition: border-color .2s; }
 a.pill:hover { color: inherit; border-color: var(--paper-ink-2); }
 
@@ -928,11 +927,3 @@ h2 em, h3 em { color: var(--paper-ink-2); }
 .help-q input { width: 100%; min-height: 52px; padding: 0 16px; border: 1px solid var(--paper-accent); border-radius: 12px; background: #fff; color: var(--paper-ink); font: inherit; font-size: 1.0625rem; }
 .help-q input:focus-visible { outline: 3px solid rgba(138, 90, 29, 0.3); outline-offset: 1px; }
 /* end of the help pages */
-
-/* ---------- bring your charts: a slim strip between two hairlines ---------- */
-.bring { padding-top: clamp(32px, 3.5vw, 48px); }
-.bring-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 48px; padding: 22px 0 24px; border-block: 1px solid var(--paper-line-2); }
-.bring-strip > div { display: grid; gap: 6px; }
-.bring-strip h2 { font-size: clamp(1.625rem, 1.3rem + 1.1vw, 2.125rem); line-height: 1.1; }
-.bring-strip p { color: var(--paper-ink-2); }
-.bring-link { font-size: 0.9375rem; font-weight: 600; }
