@@ -87,9 +87,12 @@ function searchHelp(q) {
 // Where in the app the question is about ("fixed stars" → Tables › Fixed stars). Words neither the help nor the app
 // knows, such as a person's name, are left out.
 const SPOTS = Object.values(PLACES).map((p) => ({ p, name: bag(p.path[p.path.length - 1]), all: bag(p.path.join(" ") + " " + p.words) }));
+const PLANET = bag("sun moon mercury venus mars jupiter saturn uranus neptune pluto chiron node conjunct conjunction opposite opposition square trine sextile quincunx");
 function whereIs(s) {
   const ws = askWords(s).filter((w) => VOCAB.has(w));
   if (!ws.length) return [];
+  // only planets and aspects: "when uranus square mars"
+  if (ws.every((w) => PLANET.has(w))) return [PLACES["go-forecast"].path.join(" › ")];
   return SPOTS.map((x) => ({ p: x.p, n: ws.filter((w) => x.all.has(w)).length / ws.length, c: ws.filter((w) => x.name.has(w)).length / Math.max(1, x.name.size) }))
     .filter((x) => x.n > 0.99).sort((a, b) => b.c - a.c).slice(0, 3).map((x) => x.p.path.join(" › "));
 }
