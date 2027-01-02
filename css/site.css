@@ -222,6 +222,10 @@ p { margin: 0; text-wrap: pretty; }
   .inst-main { gap: 8px; padding: 0 8px 0 14px; font-size: 0.9375rem; }
   .inst-more { width: 38px; }
 }
+@media (max-width: 380px) {
+  .inst-main small, .dl-mac small { display: block; margin-top: 3px; text-align: center; }
+  .inst-menu { min-width: calc(100vw - 42px); }
+}
 .trust { list-style: none; margin: 0; padding: 20px 0 0; align-self: stretch; display: flex; flex-wrap: wrap; gap: 8px 26px; border-top: 1px solid var(--paper-line); font-size: 0.875rem; }
 .trust li { display: flex; align-items: center; gap: 8px; }
 .trust .dot { width: 8px; height: 8px; }
@@ -489,6 +493,17 @@ a.pill:hover { color: inherit; border-color: var(--paper-ink-2); }
 .btn-ghost .dl-s { color: var(--ink-2); }
 .dl-note { font-size: 0.875rem; color: var(--ink-2); }
 .dl-note b { color: var(--ink); font-weight: 600; }
+
+/* Latest release on the download page */
+.release-overview { display: grid; grid-template-columns: 1fr 1.35fr; align-items: center; gap: clamp(32px, 5vw, 72px); }
+.release-overview h2 { margin: 14px 0 20px; }
+.release-overview .win img { display: block; height: auto; }
+.release-overview ul { list-style: none; padding: 0; margin: 24px 0 0; color: var(--paper-ink-2); font-size: 0.9375rem; }
+.release-overview li { padding: 12px 0; border-top: 1px solid var(--paper-line); }
+.release-overview b { color: var(--paper-ink); font-weight: 600; }
+@media (max-width: 860px) {
+  .release-overview { grid-template-columns: minmax(0, 1fr); }
+}
 
 /* ---------- faq ---------- */
 .faq-wrap { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px 72px; }
