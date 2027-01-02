@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://3suns.app/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image><image:loc>https://3suns.app/img/cards/3suns.jpg</image:loc></image:image>
     <image:image><image:loc>https://3suns.app/img/screens/app-paper.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://3suns.app/download</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://3suns.app/privacy</loc>
@@ -113,7 +113,7 @@
   </url>
   <url>
     <loc>https://3suns.app/chart-rectification</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <image:image><image:loc>https://3suns.app/img/screens/t-rectify.webp</image:loc></image:image>
   </url>
   <url>
@@ -684,7 +684,7 @@
   </url>
   <url>
     <loc>https://3suns.app/help</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://3suns.app/help/make-chart-text-bigger</loc>
@@ -696,11 +696,11 @@
   </url>
   <url>
     <loc>https://3suns.app/help/open-the-side-panel</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://3suns.app/help/write-notes-on-a-chart</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://3suns.app/help/compare-charts-in-a-biwheel</loc>
